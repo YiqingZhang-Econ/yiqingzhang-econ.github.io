@@ -1,0 +1,52 @@
+{
+  "report_id": "2026-12-population-productivity",
+  "period": "2025",
+  "cutoff": "2025",
+  "vintage": [
+    "db",
+    "first"
+  ],
+  "research_mode": "observed_data",
+  "source_sha256": [
+    "8d4af70e332702f83fb505d218f84fdc0010d9d6f8270a93e01d0d2ed553ffbe",
+    "b4155192685eab565fe87008f5cd4c057a4ecff3c0483712255d426bb0b98c31",
+    "ea76e7d194cc203c73a27d0824ad37d4a540bd54fc6d989783a91a770a267d7a"
+  ],
+  "files": {
+    "assets/downloads/2026-12-population-productivity/2026-12-population-productivity-accounting-bundle.xlsx": {
+      "sha256": "e374a3cc0c98bad1e962ecfa4b1b92ab7f58407e300274affc15419909537a22",
+      "bytes": 10624
+    },
+    "assets/downloads/2026-12-population-productivity/fig_09_1.xlsx": {
+      "sha256": "a774802eb10c76af87003c86523233f8bd646549475864a6cbdb5f667a1ddab2",
+      "bytes": 7468
+    },
+    "assets/downloads/2026-12-population-productivity/fig_09_2.xlsx": {
+      "sha256": "f5ca0d544856d2e17aefc56663113a3a62780911d721e013eee46118648851a0",
+      "bytes": 5169
+    },
+    "assets/figures/2026-12-population-productivity/fig_09_1_growth_scenarios.png": {
+      "sha256": "7641060ce353ed1a6be94c73704ac79020b1f7f6338727385a6cee882318184a",
+      "bytes": 535913
+    },
+    "assets/figures/2026-12-population-productivity/fig_09_1_growth_scenarios.svg": {
+      "sha256": "c5970fac65b7aa339f89fa40f7e14a807d822d68cf1ccac8a2b82f05857c1fe9",
+      "bytes": 226656
+    },
+    "assets/figures/2026-12-population-productivity/fig_09_2_ages_research.png": {
+      "sha256": "b87dfa4c435602d2da4e560aa2e4fd5b0096b38be6aa0074ae2f0305d05b7273",
+      "bytes": 418647
+    },
+    "assets/figures/2026-12-population-productivity/fig_09_2_ages_research.svg": {
+      "sha256": "e84fb9b78dad53ff7e65e4c6e5f57ffd2d3f7869b8792d000e0de3633670d780",
+      "bytes": 172123
+    }
+  },
+  "title": "“十五五”潜在增长中枢与生产率兑现条件再评估",
+  "genre": "专题研究",
+  "as_of": "2026-12-15",
+  "chart_cutoffs": {
+    "fig_09_1": "2025",
+    "fig_09_2": "2025"
+  }
+}

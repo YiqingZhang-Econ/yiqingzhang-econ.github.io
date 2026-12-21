@@ -1,0 +1,97 @@
+{
+  "report_id": "2026-09-price-to-profit",
+  "period": "2026-09",
+  "cutoff": "2026-10-27",
+  "vintage": "first_20261027",
+  "research_mode": "historical_cutoff_replay",
+  "source_sha256": [
+    "069f79be2855d466203c8d7b727a183405e741b77cf4748b77f33cd6f638dea3",
+    "12af0c239bc2ac311e9c77214dc6aa70406f651b5d381ba38df6dd87791e473b",
+    "51a5ae3b5196a2f018b5436bfd1b4fc7d2817f96831f79acaf8df2dbeb611fb0",
+    "941f27cd0b902193a1c884f440f54530e7e94ea4e1450ee079b7c81e69333177",
+    "c3f17b4e9bc99d37ebef760ab5b57b3f3a3c9cdef35496f9c1aaa341f76d9b74",
+    "f16339dd7bf8ae60dbc0312c90faa83431c681e68bc5b1e4992b0293c49d254b",
+    "f35199fcca8b89f780861efe01f61a78eed648b5825e2dc590fe7d4386cb607e",
+    "face042a9e1331118fabc953d0071499a1a640092485fa52893b319aa5c8553d"
+  ],
+  "files": {
+    "assets/downloads/2026-09-price-to-profit/2026-09-price-to-profit-accounting-bundle.xlsx": {
+      "sha256": "631f93e1f49487f31cecdcb58efd06300f867dca5df597df8ec5dd8b0dce4f2e",
+      "bytes": 11427
+    },
+    "assets/downloads/2026-09-price-to-profit/fig_01.xlsx": {
+      "sha256": "88f272579083e5513596b6a792bfddc33f9edc29bde48b18e12e7d6be2cbcb8f",
+      "bytes": 3393
+    },
+    "assets/downloads/2026-09-price-to-profit/fig_02.xlsx": {
+      "sha256": "ded098286b29f7a04adfe78087bce313b4fd8ffb3526881d8f9f7dda2af8616b",
+      "bytes": 3554
+    },
+    "assets/downloads/2026-09-price-to-profit/fig_03.xlsx": {
+      "sha256": "c47c73de084176ac6b153a11644b4cbb0ec450c8ad7975bf4b1df244b0232055",
+      "bytes": 3657
+    },
+    "assets/downloads/2026-09-price-to-profit/fig_04.xlsx": {
+      "sha256": "6c28b95c60fd4ecfba81425842d0bfce2427acdb9fd6ea7a732a4da8afb61c31",
+      "bytes": 3520
+    },
+    "assets/downloads/2026-09-price-to-profit/table_01.xlsx": {
+      "sha256": "401c161a2271405f3ec9e66ebdf7964931969a07b538a8c3590d8774bd502772",
+      "bytes": 3894
+    },
+    "assets/downloads/2026-09-price-to-profit/table_02.xlsx": {
+      "sha256": "ed3607d12711bd3ab39f877a0fe61204a681e5a8fd1b143669d7dd7edddf7a4f",
+      "bytes": 3436
+    },
+    "assets/figures/2026-09-price-to-profit/fig_01_act1_ppi_concentration_and_scissors_gap.png": {
+      "sha256": "35c7145a30de23165bb4e1ff3ec3484c912b9018d745d74797b03d08e10359e3",
+      "bytes": 285858
+    },
+    "assets/figures/2026-09-price-to-profit/fig_01_act1_ppi_concentration_and_scissors_gap.svg": {
+      "sha256": "eadd119ac96a892beed3d200464a5dff2d30e0a4031e2f82416391dbbe644be8",
+      "bytes": 152673
+    },
+    "assets/figures/2026-09-price-to-profit/fig_02_act2_volume_price_benchmark_vs_revenue_and_utilization.png": {
+      "sha256": "e5709e4b937aba574993b74917c71545396c46f75229c12942389cd252d7d24c",
+      "bytes": 249278
+    },
+    "assets/figures/2026-09-price-to-profit/fig_02_act2_volume_price_benchmark_vs_revenue_and_utilization.svg": {
+      "sha256": "a696b559bf3ad52ed95294e50f85ac31779ae27228b425e34c84f6af19504043",
+      "bytes": 145610
+    },
+    "assets/figures/2026-09-price-to-profit/fig_03_act3_unit_cost_fifo_dilution_and_profit_decomposition.png": {
+      "sha256": "0e2332f513381317be26bd4a827c5f70faf77e2991d7eea28f766b454b1d63fb",
+      "bytes": 332973
+    },
+    "assets/figures/2026-09-price-to-profit/fig_03_act3_unit_cost_fifo_dilution_and_profit_decomposition.svg": {
+      "sha256": "b12ba5d234cf8bf28502e64a7e9a2112f0a01cc51995cab1acd30238cd614c77",
+      "bytes": 178216
+    },
+    "assets/figures/2026-09-price-to-profit/fig_04_act3_k_shaped_profit_breadth_and_cashflow_verification.png": {
+      "sha256": "c54d3ca1fcada39e945880378149971e8a0618f4cea63ba73e1a05889b6c7d61",
+      "bytes": 287771
+    },
+    "assets/figures/2026-09-price-to-profit/fig_04_act3_k_shaped_profit_breadth_and_cashflow_verification.svg": {
+      "sha256": "23939aa020d99ff7c4150c75f40952be9d5cb0fac64913c881db360683a701b3",
+      "bytes": 145347
+    },
+    "assets/figures/2026-09-price-to-profit/table_01_three_stage_information_timeline_ledger.png": {
+      "sha256": "9c28de35af65f1c96ebb9c8d62d0c1532e338dd1265c2bdfb9ab48c446f45e9e",
+      "bytes": 527711
+    },
+    "assets/figures/2026-09-price-to-profit/table_01_three_stage_information_timeline_ledger.svg": {
+      "sha256": "cd0da42dc78a9907bceb91be2cfba8430e57fbee7ed093b97c3989dbe36803ee",
+      "bytes": 291110
+    },
+    "assets/figures/2026-09-price-to-profit/table_02_chain_transmission_price_output_utilization_profit.png": {
+      "sha256": "bc36aa5e2ed13c25a70ae6519538057a92b807b9b2e1041101eed353677cee56",
+      "bytes": 387954
+    },
+    "assets/figures/2026-09-price-to-profit/table_02_chain_transmission_price_output_utilization_profit.svg": {
+      "sha256": "80a82543613f901a063127fc4a01af038ad781b67d2ca0fe62889f9231f95f47",
+      "bytes": 198763
+    }
+  },
+  "genre": "跨板块追踪专题",
+  "as_of": "2026-10-27"
+}

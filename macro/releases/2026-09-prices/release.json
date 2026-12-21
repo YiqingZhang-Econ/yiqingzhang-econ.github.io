@@ -1,0 +1,155 @@
+{
+  "report_id": "2026-09-prices",
+  "period": "2026-09",
+  "cutoff": "2026-10-14",
+  "vintage": "first_20261014",
+  "research_mode": "historical_cutoff_replay",
+  "source_sha256": [
+    "069f79be2855d466203c8d7b727a183405e741b77cf4748b77f33cd6f638dea3",
+    "12af0c239bc2ac311e9c77214dc6aa70406f651b5d381ba38df6dd87791e473b",
+    "c3f17b4e9bc99d37ebef760ab5b57b3f3a3c9cdef35496f9c1aaa341f76d9b74",
+    "f16339dd7bf8ae60dbc0312c90faa83431c681e68bc5b1e4992b0293c49d254b",
+    "face042a9e1331118fabc953d0071499a1a640092485fa52893b319aa5c8553d"
+  ],
+  "files": {
+    "assets/downloads/2026-09-prices/2026-09-prices-accounting-bundle.xlsx": {
+      "sha256": "97bb72ec21e5907ed15f0b22831d01a5550bfb926248444550b31ad19d6d1c90",
+      "bytes": 17258
+    },
+    "assets/downloads/2026-09-prices/fig_01.xlsx": {
+      "sha256": "4165280cf50392709a8e3e77a56c92aadc035e613bef336652ec02a34ebd2fd9",
+      "bytes": 3433
+    },
+    "assets/downloads/2026-09-prices/fig_02.xlsx": {
+      "sha256": "03c82d33eebe46c9a6885def6ca092be720486bb70bdec285c68f7c9d1a0dd80",
+      "bytes": 3705
+    },
+    "assets/downloads/2026-09-prices/fig_03.xlsx": {
+      "sha256": "2630e742b346a0d6df018b2b0c384432647ce734547ee2c6e25a8940d87d9fd1",
+      "bytes": 3828
+    },
+    "assets/downloads/2026-09-prices/fig_04.xlsx": {
+      "sha256": "a40d9c14c1b58dc7b9b3a11a19c99505f97bb0d0728609b0134da43a22208f21",
+      "bytes": 3624
+    },
+    "assets/downloads/2026-09-prices/fig_05.xlsx": {
+      "sha256": "6cf8b2e65be69cea278ae1be10f36ac03848c85dcf3379565afe2c5728ebe989",
+      "bytes": 4047
+    },
+    "assets/downloads/2026-09-prices/fig_06.xlsx": {
+      "sha256": "814e8f035cf990a56ba14521a6f83e5961836076966327368ef14368f9d22b2f",
+      "bytes": 3253
+    },
+    "assets/downloads/2026-09-prices/table_01.xlsx": {
+      "sha256": "9e379cb9af1eaac5dcd23438be98943e81938887e2f0ef7cd76c716970aaff11",
+      "bytes": 8321
+    },
+    "assets/downloads/2026-09-prices/table_02.xlsx": {
+      "sha256": "7ece34d9e750c6c1979c57fa711ede45b6ba47cad43e6bbd80277e7cbf96fab4",
+      "bytes": 7068
+    },
+    "assets/downloads/2026-09-prices/table_03.xlsx": {
+      "sha256": "a399b2e4c8253c348d449ce47a4022d7b21ea4d3aa6b191d21c90b5a7425e9f1",
+      "bytes": 7686
+    },
+    "assets/figures/04-gallery/prices_01_c5_zero_aligned.png": {
+      "sha256": "aaba921089903a7dd91a790dbc340ab96aa94fac549c232e02a365979d715f5d",
+      "bytes": 319774
+    },
+    "assets/figures/04-gallery/prices_01_c5_zero_aligned.svg": {
+      "sha256": "8b86edae8223b7578f1f251b20ad478dc0b667309445646973b558859d5d9b03",
+      "bytes": 118810
+    },
+    "assets/figures/04-gallery/prices_02_core_macro_4panel.png": {
+      "sha256": "4d8670d16b172415ebbf3ae09515fc889adaabc362823d51c01db2fe4e8a9f6d",
+      "bytes": 545033
+    },
+    "assets/figures/04-gallery/prices_02_core_macro_4panel.svg": {
+      "sha256": "3b428530959d3d93f248545e6db0bf59174e101ea9541e1f3a3c66dd5f48a038",
+      "bytes": 211633
+    },
+    "assets/figures/04-gallery/prices_03_c6_ppi_industry_rank.png": {
+      "sha256": "4420772a268d415520d8359ca04f500b3e0d8b21c589e502c1a8b3968ece259d",
+      "bytes": 334661
+    },
+    "assets/figures/04-gallery/prices_03_c6_ppi_industry_rank.svg": {
+      "sha256": "3c88cd268e9c8a725b0336be08eb96a24e59da16a3293a957632a0642822d5a4",
+      "bytes": 168610
+    },
+    "assets/figures/2026-09-prices/fig_01_cpi_seasonality_comparison.png": {
+      "sha256": "27b10d934e8252a7f57ca453588569d88513b071d4c36b0187bc28a8fef817dc",
+      "bytes": 318133
+    },
+    "assets/figures/2026-09-prices/fig_01_cpi_seasonality_comparison.svg": {
+      "sha256": "e53b3fad48604029b12b8c29ebb7fd1fe9fe4a1e8bab3ae3ae8eefc68530ed18",
+      "bytes": 171197
+    },
+    "assets/figures/2026-09-prices/fig_02_cpi_ppi_carryover_newprice.png": {
+      "sha256": "91037ebab251c2775774960cc9525a9e0c3a4be9fb36523e74fc7171c74e8397",
+      "bytes": 351811
+    },
+    "assets/figures/2026-09-prices/fig_02_cpi_ppi_carryover_newprice.svg": {
+      "sha256": "355b331041b5b68c36135482b8f40ea2e36bfb6bb57881c4a746ac4dac0db374",
+      "bytes": 149489
+    },
+    "assets/figures/2026-09-prices/fig_03_ppi_mutual_exclusive_contribution.png": {
+      "sha256": "e5c6a8c8e0d1304a49ebe97f27d2be51ace19d80000eed8e778571a37ad4e72e",
+      "bytes": 472404
+    },
+    "assets/figures/2026-09-prices/fig_03_ppi_mutual_exclusive_contribution.svg": {
+      "sha256": "c53fc8f2554043042832f3b855093678e087d0a11256abbafd725a96eb991b63",
+      "bytes": 237178
+    },
+    "assets/figures/2026-09-prices/fig_04_ppi_breadth_vs_pmi_prices.png": {
+      "sha256": "fd23afef728b9c69c3c228a39b71a315717c7e90e021031073f06705588e7230",
+      "bytes": 344454
+    },
+    "assets/figures/2026-09-prices/fig_04_ppi_breadth_vs_pmi_prices.svg": {
+      "sha256": "bc40f7fa5cae172d106f58da72557999cf3e23599bd2dbabc926c3527ae1cd20",
+      "bytes": 164392
+    },
+    "assets/figures/2026-09-prices/fig_05_scissors_gap_oil_transmission_and_construction.png": {
+      "sha256": "38a2f1b01244f7b6c4a2c0c337ee3cc8f2b36295456b11e27bebc23ed828b909",
+      "bytes": 482981
+    },
+    "assets/figures/2026-09-prices/fig_05_scissors_gap_oil_transmission_and_construction.svg": {
+      "sha256": "ea3a10e0504c0375dabc6383bab2889606c7da3c39023ada8336c975b3b0a5d1",
+      "bytes": 214806
+    },
+    "assets/figures/2026-09-prices/fig_06_quarterly_gdp_deflator_and_nominal_bridge.png": {
+      "sha256": "d78c70b36558f4c1314d2ab542270a143179066f0cd18ef713315d64ec4a591c",
+      "bytes": 310645
+    },
+    "assets/figures/2026-09-prices/fig_06_quarterly_gdp_deflator_and_nominal_bridge.svg": {
+      "sha256": "93b3895bc899cfe4d7159a6746caf051e9f08c26274c82329dbbe3486c506d1b",
+      "bytes": 139943
+    },
+    "assets/figures/2026-09-prices/table_01_headline_surprise_and_cpi_accounting.png": {
+      "sha256": "8097404b1f688b4c45ea9a46d6c0b7b38fe86dd0ce383c3cf4fe09e976901b83",
+      "bytes": 735756
+    },
+    "assets/figures/2026-09-prices/table_01_headline_surprise_and_cpi_accounting.svg": {
+      "sha256": "68fa36113c1e7b2d32980864ac5520da8e70373503d3295975fa52f4228a0bcc",
+      "bytes": 327642
+    },
+    "assets/figures/2026-09-prices/table_02_core_cpi_dual_column_ledger.png": {
+      "sha256": "7c49561fbd8fe5114544798616acfaa05d34fdbe407a781fae2e38240797d045",
+      "bytes": 449555
+    },
+    "assets/figures/2026-09-prices/table_02_core_cpi_dual_column_ledger.svg": {
+      "sha256": "48f05ca8a6ffb46c7d8e9b25970ae8ec2a7c6af0a49a838b2b5f2a3de0e9fdaa",
+      "bytes": 235954
+    },
+    "assets/figures/2026-09-prices/table_03_q3_deflator_bridge_and_oct_scenarios.png": {
+      "sha256": "028aa73d03f1974a0e2818640b7bbfb571828df1ae106fd89047d6d97ef32541",
+      "bytes": 511688
+    },
+    "assets/figures/2026-09-prices/table_03_q3_deflator_bridge_and_oct_scenarios.svg": {
+      "sha256": "8c6bd349ff4de2066088cd461568504da150bba41d83a2cc2f21bd0b515a6c87",
+      "bytes": 260315
+    }
+  },
+  "title": "油煤领涨推高PPI，资源开采占优，名义增长提速仍看实际需求",
+  "genre": "数据点评",
+  "as_of": "2026-10-14"
+}

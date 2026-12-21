@@ -1,0 +1,52 @@
+{
+  "report_id": "2026-11-consumption",
+  "period": "2026-11、2026Q3",
+  "cutoff": "2026-11、2026Q3",
+  "vintage": [
+    "db",
+    "db_20261213",
+    "first",
+    "first_20261019"
+  ],
+  "research_mode": "observed_data",
+  "source_sha256": [
+    "5bf3053a94ddbd39c28bb928ff76e9b0cb36da748820e4ac2953539c7b945532"
+  ],
+  "files": {
+    "assets/downloads/2026-11-consumption/2026-11-consumption-accounting-bundle.xlsx": {
+      "sha256": "b932d78ced22f337f5404341a51d82c2b4ba3ca29efddb5f27055c4b2bc2567c",
+      "bytes": 119210
+    },
+    "assets/downloads/2026-11-consumption/fig_02_1.xlsx": {
+      "sha256": "8d5f690d8bb463c13bc8edaed3c0a962648fb3e9f84a6507860d6b2936719588",
+      "bytes": 112391
+    },
+    "assets/downloads/2026-11-consumption/fig_02_2.xlsx": {
+      "sha256": "3c95679d6ce98b9918739f7d607b690d8792c2ba05aa576bf1f4b51d81b76782",
+      "bytes": 8830
+    },
+    "assets/figures/2026-11-consumption/fig_02_1_retail.png": {
+      "sha256": "dbb9608833cd4b4a26c079060847905046f5a40d9128015fdcbe46412860bce9",
+      "bytes": 599492
+    },
+    "assets/figures/2026-11-consumption/fig_02_1_retail.svg": {
+      "sha256": "3c111046283d1b72bc88b593fd706833d40898a6988f2fd9392c2c923b28b5b2",
+      "bytes": 265342
+    },
+    "assets/figures/2026-11-consumption/fig_02_2_household_apc.png": {
+      "sha256": "1f02fe226ca335c239decd9547f558ed7ec501afd89c93d23bd853856f28281c",
+      "bytes": 635118
+    },
+    "assets/figures/2026-11-consumption/fig_02_2_household_apc.svg": {
+      "sha256": "e2c8b5f74758f3009ad5d70946b1b6fe02aa5885f4012a3b00afd151fa17e462",
+      "bytes": 152692
+    }
+  },
+  "title": "汽车抵消八成非车零售增量，消费配置偏向服务与下沉必选",
+  "genre": "数据点评",
+  "as_of": "2026-12-18",
+  "chart_cutoffs": {
+    "fig_02_1": "2026-11",
+    "fig_02_2": "2026Q3"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "report_id": "2026-10-money-credit",
+  "period": "2026-12",
+  "cutoff": "2026-12-18",
+  "vintage": "db_20261218",
+  "research_mode": "observed_data",
+  "source_sha256": [
+    "99fa94184ea88dc53cd45e8ce88a015ccda3ee54ccb8dfb327a75e7013caac98",
+    "a4b3126e088c52d4c222e00fbce397eebef137e948320a7b7eb1b0b72e0e4367",
+    "b697b12a425a268ff4fed926e802fdf2cc28a4dfe83bb5e2bac78a14c0a63a94"
+  ],
+  "files": {
+    "assets/downloads/2026-10-money-credit/2026-10-money-credit-accounting-bundle.xlsx": {
+      "sha256": "43192e0b4d315c106e2ed186a3eafa83dd70b65c8b82b226a0f075ea64bd441a",
+      "bytes": 12555
+    },
+    "assets/downloads/2026-10-money-credit/fig_06_1.xlsx": {
+      "sha256": "4d3ae729edfb9f2ef1aa73dcaedd28c2569f6710ef90f80082bab70056b16adb",
+      "bytes": 5902
+    },
+    "assets/downloads/2026-10-money-credit/fig_06_2.xlsx": {
+      "sha256": "5ad8566095772a904224c899f06b84f17f4a80e5637d6d0db8c6b240d0884dfd",
+      "bytes": 5275
+    },
+    "assets/downloads/2026-10-money-credit/fig_06_3.xlsx": {
+      "sha256": "b0f09b9c912764b4c34ddc504f07060c09f1b1cd00b52a6ce5269ebb1ac4e372",
+      "bytes": 5383
+    },
+    "assets/figures/2026-10-money-credit/fig_06_1_broad_money_credit_transmission.png": {
+      "sha256": "33df1e845bdd7b7cb6b39ed543e795662cca8fe0fdce030c726f271eefed1f61",
+      "bytes": 524099
+    },
+    "assets/figures/2026-10-money-credit/fig_06_1_broad_money_credit_transmission.svg": {
+      "sha256": "ad4310f260ce5797a2cbf39566799f761754ff62e441f947abe893f147036c34",
+      "bytes": 183878
+    },
+    "assets/figures/2026-10-money-credit/fig_06_2_tsf_yoy_change_decomposition.png": {
+      "sha256": "98d25ba3f0574c0d3f968c6cdd4f487793e2637494f1cdb3aa56cad562dfe4ac",
+      "bytes": 505891
+    },
+    "assets/figures/2026-10-money-credit/fig_06_2_tsf_yoy_change_decomposition.svg": {
+      "sha256": "5727a4ca3a87c5b27731a190cae4cf621b6e51eda8e7194900671a6fa7858148",
+      "bytes": 300337
+    },
+    "assets/figures/2026-10-money-credit/fig_06_3_funding_rates_policy_anchor.png": {
+      "sha256": "6336c069c964ad1d9ae2a9b54c8353068a723676280b42da561d4336842ce222",
+      "bytes": 461243
+    },
+    "assets/figures/2026-10-money-credit/fig_06_3_funding_rates_policy_anchor.svg": {
+      "sha256": "4a080390efcc5ff4160a66ea9d2751ec45df87636d125959bafef450bb9b2238",
+      "bytes": 231182
+    }
+  },
+  "title": "政府债撑起社融多增，M1提速九成来自低基数，年末利率债偏向短端",
+  "genre": "数据点评",
+  "as_of": "2026-11-13",
+  "chart_cutoffs": {
+    "fig_06_1": "2026-12-18",
+    "fig_06_2": "2026-12-18",
+    "fig_06_3": "2026-12-18"
+  }
+}

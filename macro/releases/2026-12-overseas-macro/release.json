@@ -1,0 +1,67 @@
+{
+  "report_id": "2026-12-overseas-macro",
+  "period": "2026-11、2026-12",
+  "cutoff": "2026-11、2026-12-18",
+  "vintage": [
+    "db",
+    "db_20261218",
+    "db_20261221",
+    "first"
+  ],
+  "research_mode": "observed_data",
+  "source_sha256": [
+    "843403a8cc26161c950868a2f721d588e2f52f350ce75c11ec0c163d03dc7ac3",
+    "af0348cb1f9b832d3103de7bc8c2ddcb9d65c7981aa64577128c478d2104885a",
+    "ebfb79ccb6aff0d9a2f8c582a9cb5f7f56df776e5af935b7f300c1bc81d3ba90"
+  ],
+  "files": {
+    "assets/downloads/2026-12-overseas-macro/2026-12-overseas-macro-accounting-bundle.xlsx": {
+      "sha256": "a0989a087fb4dbfc2903f46a90b1b2aaabffe5cd978050c1d61a3d6ce8984370",
+      "bytes": 148785
+    },
+    "assets/downloads/2026-12-overseas-macro/fig_08_1.xlsx": {
+      "sha256": "20e9ccf70ce951c72fde6bc6be0aea6fd7e643520f96777733d763fcc5f61e6a",
+      "bytes": 35113
+    },
+    "assets/downloads/2026-12-overseas-macro/fig_08_2.xlsx": {
+      "sha256": "ed182a6e012cf9f95d91fe1b2f4a30bae3b1b9259790d5d98ff9e541bde4041f",
+      "bytes": 15469
+    },
+    "assets/downloads/2026-12-overseas-macro/fig_08_3.xlsx": {
+      "sha256": "2728234e5584f8804f31b87deaf7e4ae1308c335b47d9569763840eacceef286",
+      "bytes": 102232
+    },
+    "assets/figures/2026-12-overseas-macro/fig_08_1_us_cpi.png": {
+      "sha256": "54ff88cb1cf510e528842384093bba183d26af75d56c20314b6e02c18ae22d75",
+      "bytes": 536930
+    },
+    "assets/figures/2026-12-overseas-macro/fig_08_1_us_cpi.svg": {
+      "sha256": "eb2273e65eec2fd35eceba1f883a5acaf3445cd2797aec920ed798a07b8a8545",
+      "bytes": 312144
+    },
+    "assets/figures/2026-12-overseas-macro/fig_08_2_us_jobs.png": {
+      "sha256": "cf0737887186de5c1be0753f61f805469109c2f1fee2b23c4af60d787bfaed3d",
+      "bytes": 774842
+    },
+    "assets/figures/2026-12-overseas-macro/fig_08_2_us_jobs.svg": {
+      "sha256": "85f1474bc3397f465b7be26e4280f610e0a8e923b81f6caaa17d7e426b5e865a",
+      "bytes": 272929
+    },
+    "assets/figures/2026-12-overseas-macro/fig_08_3_ust_curve.png": {
+      "sha256": "a2413c64a4eebec403d0cb85bb178b46e6645e10a896b8b09ad0ca5006d3b511",
+      "bytes": 515515
+    },
+    "assets/figures/2026-12-overseas-macro/fig_08_3_ust_curve.svg": {
+      "sha256": "5dae1ddb73d39a018abc3b2fc6cd97cc9280642444538497bc124de302245a94",
+      "bytes": 284557
+    }
+  },
+  "title": "美国12月加息后，1月料按兵不动，美债宜小幅拉长久期",
+  "genre": "海外点评",
+  "as_of": "2026-12-16",
+  "chart_cutoffs": {
+    "fig_08_1": "2026-11",
+    "fig_08_2": "2026-11",
+    "fig_08_3": "2026-12-18"
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "report_id": "2026-11-property-investment",
+  "period": "2026-11",
+  "cutoff": "2026-11",
+  "vintage": [
+    "db",
+    "first",
+    "first_20220221",
+    "first_20220316",
+    "first_20220415",
+    "first_20220518",
+    "first_20220616",
+    "first_20220715",
+    "first_20220815",
+    "first_20220916",
+    "first_20221024",
+    "first_20221116",
+    "first_20221215",
+    "first_20230116",
+    "first_20230216",
+    "first_20230316",
+    "first_20230415",
+    "first_20230517",
+    "first_20230615",
+    "first_20230715",
+    "first_20230816",
+    "first_20230915",
+    "first_20231019",
+    "first_20231116",
+    "first_20231215",
+    "first_20240117",
+    "first_20240223",
+    "first_20240315",
+    "first_20240416",
+    "first_20240517",
+    "first_20240617",
+    "first_20240715",
+    "first_20240815",
+    "first_20240914",
+    "first_20241018",
+    "first_20241115",
+    "first_20241216",
+    "first_20250117",
+    "first_20250219",
+    "first_20250317",
+    "first_20250416",
+    "first_20250519",
+    "first_20250616",
+    "first_20250715",
+    "first_20250815",
+    "first_20250915",
+    "first_20251020",
+    "first_20251114",
+    "first_20251215",
+    "first_20260119",
+    "first_20260213",
+    "first_20260316",
+    "first_20260416",
+    "first_20260518",
+    "first_20260616",
+    "first_20260715",
+    "first_20260817",
+    "first_20260915",
+    "first_20261019",
+    "first_20261116",
+    "first_20261215"
+  ],
+  "research_mode": "observed_data",
+  "source_sha256": [
+    "d5128df04a611ee6045a2a1965d6b0f66381f1efe8397977c4e7c94571905065"
+  ],
+  "files": {
+    "assets/downloads/2026-11-property-investment/2026-11-property-investment-accounting-bundle.xlsx": {
+      "sha256": "7b3bb23c2848be002c1bbd0d441b6a8105ca8ac0338d7e1e329a5af87f3c6cc2",
+      "bytes": 74742
+    },
+    "assets/downloads/2026-11-property-investment/fig_03_1.xlsx": {
+      "sha256": "d4fa484490cd093abf6a745134554e373563609fdc747ef915c169cc3c9c0ee3",
+      "bytes": 25907
+    },
+    "assets/downloads/2026-11-property-investment/fig_03_2.xlsx": {
+      "sha256": "f0997469c379540d68bb13c8613a97b4aec90cd49c03ae0398393d7b96b406b9",
+      "bytes": 11834
+    },
+    "assets/downloads/2026-11-property-investment/fig_03_3.xlsx": {
+      "sha256": "31cb52d496de069e1ede8cc79b87334325455f236b8a0a6216da330d21f15d1f",
+      "bytes": 41031
+    },
+    "assets/figures/2026-11-property-investment/fig_03_1_investment.png": {
+      "sha256": "403d006050165f2d4b774e493f6fc80383bda8fe9d3960f08a47726ec99c3c1c",
+      "bytes": 638639
+    },
+    "assets/figures/2026-11-property-investment/fig_03_1_investment.svg": {
+      "sha256": "bead0445ffb2e55bedb53ac875973e3201ecafdfec3cce63241b6db64d0c08fc",
+      "bytes": 229139
+    },
+    "assets/figures/2026-11-property-investment/fig_03_2_property_chain.png": {
+      "sha256": "938de025f75ff1a0736b640ccfd16be4bc17c57ac6a840156210f69985249a3a",
+      "bytes": 520599
+    },
+    "assets/figures/2026-11-property-investment/fig_03_2_property_chain.svg": {
+      "sha256": "2c03f9dc82768a3e9c141d9aba45710b2dfb84fe12e22a01a13a4b42d9b83216",
+      "bytes": 150025
+    },
+    "assets/figures/2026-11-property-investment/fig_03_3_home_price_breadth.png": {
+      "sha256": "870599ba6dc21288060733cedc9155723c1e39b8be1feaf87e2ec9b831cf2c5f",
+      "bytes": 607716
+    },
+    "assets/figures/2026-11-property-investment/fig_03_3_home_price_breadth.svg": {
+      "sha256": "4a8e03662663d38f848530f4c9f890526e48fe441517e539881a4414684b6e2c",
+      "bytes": 227001
+    }
+  },
+  "title": "地产以外的投资拖累加深，稳投资先看设备交付与项目拨款",
+  "genre": "数据点评",
+  "as_of": "2026-12-18",
+  "chart_cutoffs": {
+    "fig_03_1": "2026-11",
+    "fig_03_2": "2026-11",
+    "fig_03_3": "2026-11"
+  }
+}

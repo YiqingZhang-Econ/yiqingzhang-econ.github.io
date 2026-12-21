@@ -1,0 +1,62 @@
+{
+  "report_id": "2026-12-macro-asset-allocation",
+  "period": "2026-12",
+  "cutoff": "2026-12-18",
+  "vintage": "db_20261218",
+  "research_mode": "observed_data",
+  "source_sha256": [
+    "2fab3594be3330eedb10c665e82a57142c1d902bdc50f8b994ddc6f51ff70afa",
+    "9bef88fca44f37e19da888c2246c60eeb2bac553d63b63fe8d36708ab2747c67",
+    "d505619584db6f2bf3d616592bcf866f97e6be22343e6e189ce78d77b658bfc8"
+  ],
+  "files": {
+    "assets/downloads/2026-12-macro-asset-allocation/2026-12-macro-asset-allocation-accounting-bundle.xlsx": {
+      "sha256": "7a994e7565aa1b7a746aaff36d295cd497d53a7b4acd7b086c2ab0c744a30b40",
+      "bytes": 43731
+    },
+    "assets/downloads/2026-12-macro-asset-allocation/fig_10_2.xlsx": {
+      "sha256": "99b16cde201c73a41fac3521f291f66dd1ebd43dfd3da6342f7834a8c980f841",
+      "bytes": 22468
+    },
+    "assets/downloads/2026-12-macro-asset-allocation/fig_10_3.xlsx": {
+      "sha256": "b5c9de772f4259c4ff4b84cf30b0e50bc177d603b60902faf662c9d9b8b2da82",
+      "bytes": 21553
+    },
+    "assets/downloads/2026-12-macro-asset-allocation/table_10_1.xlsx": {
+      "sha256": "7a12a03c4f5032db1a9a2eefe687e379fef4d825fa26eb6d258ef0bc4c01c686",
+      "bytes": 3709
+    },
+    "assets/figures/2026-12-macro-asset-allocation/fig_10_2_gold_vs_us_real_rate.png": {
+      "sha256": "1489a9dccf85611a91ce3fb9bd264820cf8e3b387ab889294f97a56558983d3e",
+      "bytes": 495592
+    },
+    "assets/figures/2026-12-macro-asset-allocation/fig_10_2_gold_vs_us_real_rate.svg": {
+      "sha256": "178941aa116998e1dd1e21613e0c11f70b0064419d48556f9b3e2d05e672f441",
+      "bytes": 196629
+    },
+    "assets/figures/2026-12-macro-asset-allocation/fig_10_3_csi300_erp_and_dividend_spread.png": {
+      "sha256": "c164cfbc0ba0bf165b3a47fd0f4a2fe6d31c4dd85bb97b03f4207524dfb2a568",
+      "bytes": 578881
+    },
+    "assets/figures/2026-12-macro-asset-allocation/fig_10_3_csi300_erp_and_dividend_spread.svg": {
+      "sha256": "5de93a686ec53044794b3c72844e06eed9ab140dca5427fcf69174ec7b6ae404",
+      "bytes": 236970
+    },
+    "assets/figures/2026-12-macro-asset-allocation/table_10_1_cn_us_term_structure.png": {
+      "sha256": "721a4e2682c1a65002efab623ec335de44858a0541714166b41d1dbed0f48bd8",
+      "bytes": 580668
+    },
+    "assets/figures/2026-12-macro-asset-allocation/table_10_1_cn_us_term_structure.svg": {
+      "sha256": "f0e40ddcd407922d9822f802fb3fec7abbeabf53a886967bdc9c187736c76b9e",
+      "bytes": 237931
+    }
+  },
+  "title": "实际增长有望守住目标下沿，债息下行贡献近八成股债利差改善",
+  "genre": "资产配置",
+  "as_of": "2026-12-18",
+  "chart_cutoffs": {
+    "table_10_1": "2026-12-18",
+    "fig_10_2": "2026-12-18",
+    "fig_10_3": "2026-12-18"
+  }
+}
