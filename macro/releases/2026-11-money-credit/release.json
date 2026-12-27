@@ -1,0 +1,67 @@
+{
+  "report_id": "2026-11-money-credit",
+  "period": "2026-11",
+  "cutoff": "2026-11、2026-12-25",
+  "chart_cutoffs": {
+    "fig_06_1": "2026-11",
+    "fig_06_2": "2026-11",
+    "fig_06_3": "2026-12-25"
+  },
+  "title": "政府债撑起八成新增社融，信用扩张仍偏窄——跨年利率债偏向短端",
+  "genre": "数据点评",
+  "as_of": "2026-12-14",
+  "source_sha256": [
+    "174cb187b46560375a0e73abae81846a8ff711d3dce52804f063fafb3abb29e1",
+    "1c60c746f6d392d7985dbb8bc0997554ff3ba759e36763ba9ea2881364daee88",
+    "1ff30d073882f0b154f9713b2d54b08924d9b6fa1069d6b73983628558f68fa1",
+    "3d73b8090ab9f1e7f305371fd41aaa64045252c776cba3d8dba7143d44965ce5",
+    "4d8ab5f5526b6045816bb75abe5dc717117f53cf7404d111902e2510ff60a77d",
+    "6d7b9060843ad14478d40118d74cca34eb2e411aed545efb9751be35989cead0",
+    "99fa94184ea88dc53cd45e8ce88a015ccda3ee54ccb8dfb327a75e7013caac98",
+    "a8c575d73fd7b22f3cf73fe990d82dba77e6279119198adc4f5bee6c3edbbc43",
+    "f3410bd0a251d075ae4247ea51762cfe1865d2ae44dcfbd74ebc2811eb270f1e",
+    "f816f258d8ecb43af3bb800a7af8bdb3863fc1e634a2a6b95755a5e55e729132"
+  ],
+  "files": {
+    "assets/downloads/2026-11-money-credit/2026-11-money-credit-accounting-bundle.xlsx": {
+      "sha256": "7b3b16850bffdacbf7ef1ec56bd4ad578af84b8182aaf104828da24553bfe11d",
+      "bytes": 13117
+    },
+    "assets/downloads/2026-11-money-credit/fig_06_1.xlsx": {
+      "sha256": "8f80dc4ea50d5da15c7c30883694622e24d8d77fd3b74a9c2c7cca790317de5a",
+      "bytes": 15411
+    },
+    "assets/downloads/2026-11-money-credit/fig_06_2.xlsx": {
+      "sha256": "b16676e3f6b4fff8cff4d40262835a69d4ce86fbab583d781958eb70347a7829",
+      "bytes": 14355
+    },
+    "assets/downloads/2026-11-money-credit/fig_06_3.xlsx": {
+      "sha256": "6ebc701f140653f8163f59ac053114aec950c7e018aa99ee3d42e821cc0e5ac1",
+      "bytes": 11091
+    },
+    "assets/figures/2026-11-money-credit/fig_06_1_broad_money_credit_transmission.png": {
+      "sha256": "3d73b8090ab9f1e7f305371fd41aaa64045252c776cba3d8dba7143d44965ce5",
+      "bytes": 357492
+    },
+    "assets/figures/2026-11-money-credit/fig_06_1_broad_money_credit_transmission.svg": {
+      "sha256": "a8c575d73fd7b22f3cf73fe990d82dba77e6279119198adc4f5bee6c3edbbc43",
+      "bytes": 126667
+    },
+    "assets/figures/2026-11-money-credit/fig_06_2_tsf_yoy_change_decomposition.png": {
+      "sha256": "6d7b9060843ad14478d40118d74cca34eb2e411aed545efb9751be35989cead0",
+      "bytes": 469967
+    },
+    "assets/figures/2026-11-money-credit/fig_06_2_tsf_yoy_change_decomposition.svg": {
+      "sha256": "4d8ab5f5526b6045816bb75abe5dc717117f53cf7404d111902e2510ff60a77d",
+      "bytes": 248753
+    },
+    "assets/figures/2026-11-money-credit/fig_06_3_funding_rates_policy_anchor.png": {
+      "sha256": "f816f258d8ecb43af3bb800a7af8bdb3863fc1e634a2a6b95755a5e55e729132",
+      "bytes": 470244
+    },
+    "assets/figures/2026-11-money-credit/fig_06_3_funding_rates_policy_anchor.svg": {
+      "sha256": "1ff30d073882f0b154f9713b2d54b08924d9b6fa1069d6b73983628558f68fa1",
+      "bytes": 248310
+    }
+  }
+}

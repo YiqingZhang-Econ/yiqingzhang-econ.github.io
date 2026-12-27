@@ -1,0 +1,51 @@
+{
+  "report_id": "2026-11-industrial-profits",
+  "period": "2026-11",
+  "cutoff": "2026-11",
+  "chart_cutoffs": {
+    "fig_01_1": "2026-11",
+    "fig_01_2": "2026-11"
+  },
+  "title": "工业利润增速降至4.9%，电子与资源行业之外盈利转弱",
+  "genre": "数据点评",
+  "as_of": "2026-12-27",
+  "source_sha256": [
+    "fc3e86087201e7ebca37a0c9f7c2db47ef40967f8cefe79d825f2fe4ce1de4d7",
+    "198b2f8ade507254286357831c9a88f49427a8a6f90154a99697307601fec12d",
+    "51a5ae3b5196a2f018b5436bfd1b4fc7d2817f96831f79acaf8df2dbeb611fb0",
+    "60e1e9a2ecbabb7719d783bb75175dc261e0caf9b437b19c533baae2b2af9abf",
+    "75e9b06df33d8e1c834122e7010d8cf8b3c1e5a6f0d899e433c9c8bc9f029b95",
+    "dffb539f73524b98deef025ab2926346bd95abb50376d365fad808076edd1ccf",
+    "c213947ba9f85d6e066d170bc1dc6614c932a1cbd9f0be95bdc9d1a84b7c5538"
+  ],
+  "files": {
+    "assets/downloads/2026-11-industrial-profits/2026-11-industrial-profits-accounting-bundle.xlsx": {
+      "sha256": "5a6667317416a66a0324d89cec5397aef2c5fe0e6d4bf7a80d74827c57fae6ee",
+      "bytes": 5358
+    },
+    "assets/downloads/2026-11-industrial-profits/fig_01_1.xlsx": {
+      "sha256": "a3a04c7bd3c5d18e88d6074c3e11630b713bc3ebf4f6d6ea309713564ceb609b",
+      "bytes": 7562
+    },
+    "assets/downloads/2026-11-industrial-profits/fig_01_2.xlsx": {
+      "sha256": "50879eee26181fb108627378fcfa56185b56d6f971f40da8cb6c4201304de238",
+      "bytes": 7266
+    },
+    "assets/figures/2026-11-industrial-profits/fig_01_1_pmi_pulls_spreads.png": {
+      "sha256": "60e1e9a2ecbabb7719d783bb75175dc261e0caf9b437b19c533baae2b2af9abf",
+      "bytes": 349388
+    },
+    "assets/figures/2026-11-industrial-profits/fig_01_1_pmi_pulls_spreads.svg": {
+      "sha256": "fc3e86087201e7ebca37a0c9f7c2db47ef40967f8cefe79d825f2fe4ce1de4d7",
+      "bytes": 150821
+    },
+    "assets/figures/2026-11-industrial-profits/fig_01_2_production_profit_inventory.png": {
+      "sha256": "198b2f8ade507254286357831c9a88f49427a8a6f90154a99697307601fec12d",
+      "bytes": 353745
+    },
+    "assets/figures/2026-11-industrial-profits/fig_01_2_production_profit_inventory.svg": {
+      "sha256": "dffb539f73524b98deef025ab2926346bd95abb50376d365fad808076edd1ccf",
+      "bytes": 155754
+    }
+  }
+}

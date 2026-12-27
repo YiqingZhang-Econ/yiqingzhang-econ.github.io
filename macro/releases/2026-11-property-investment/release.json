@@ -2,70 +2,14 @@
   "report_id": "2026-11-property-investment",
   "period": "2026-11",
   "cutoff": "2026-11",
-  "vintage": [
-    "db",
-    "first",
-    "first_20220221",
-    "first_20220316",
-    "first_20220415",
-    "first_20220518",
-    "first_20220616",
-    "first_20220715",
-    "first_20220815",
-    "first_20220916",
-    "first_20221024",
-    "first_20221116",
-    "first_20221215",
-    "first_20230116",
-    "first_20230216",
-    "first_20230316",
-    "first_20230415",
-    "first_20230517",
-    "first_20230615",
-    "first_20230715",
-    "first_20230816",
-    "first_20230915",
-    "first_20231019",
-    "first_20231116",
-    "first_20231215",
-    "first_20240117",
-    "first_20240223",
-    "first_20240315",
-    "first_20240416",
-    "first_20240517",
-    "first_20240617",
-    "first_20240715",
-    "first_20240815",
-    "first_20240914",
-    "first_20241018",
-    "first_20241115",
-    "first_20241216",
-    "first_20250117",
-    "first_20250219",
-    "first_20250317",
-    "first_20250416",
-    "first_20250519",
-    "first_20250616",
-    "first_20250715",
-    "first_20250815",
-    "first_20250915",
-    "first_20251020",
-    "first_20251114",
-    "first_20251215",
-    "first_20260119",
-    "first_20260213",
-    "first_20260316",
-    "first_20260416",
-    "first_20260518",
-    "first_20260616",
-    "first_20260715",
-    "first_20260817",
-    "first_20260915",
-    "first_20261019",
-    "first_20261116",
-    "first_20261215"
-  ],
-  "research_mode": "observed_data",
+  "chart_cutoffs": {
+    "fig_03_1": "2026-11",
+    "fig_03_2": "2026-11",
+    "fig_03_3": "2026-11"
+  },
+  "title": "地产以外的投资拖累加深，稳投资先看设备交付与项目拨款",
+  "genre": "数据点评",
+  "as_of": "2026-12-18",
   "source_sha256": [
     "d5128df04a611ee6045a2a1965d6b0f66381f1efe8397977c4e7c94571905065"
   ],
@@ -91,7 +35,7 @@
       "bytes": 638639
     },
     "assets/figures/2026-11-property-investment/fig_03_1_investment.svg": {
-      "sha256": "bead0445ffb2e55bedb53ac875973e3201ecafdfec3cce63241b6db64d0c08fc",
+      "sha256": "7f2b0c9a010731db0bccfbffc6748a045ec33875575e8fa7ce8357c631258177",
       "bytes": 229139
     },
     "assets/figures/2026-11-property-investment/fig_03_2_property_chain.png": {
@@ -99,7 +43,7 @@
       "bytes": 520599
     },
     "assets/figures/2026-11-property-investment/fig_03_2_property_chain.svg": {
-      "sha256": "2c03f9dc82768a3e9c141d9aba45710b2dfb84fe12e22a01a13a4b42d9b83216",
+      "sha256": "c8d714ef0be6af7b32b9d6dec88e8576cca6229a0e6fa7808c33814d24478406",
       "bytes": 150025
     },
     "assets/figures/2026-11-property-investment/fig_03_3_home_price_breadth.png": {
@@ -107,16 +51,8 @@
       "bytes": 607716
     },
     "assets/figures/2026-11-property-investment/fig_03_3_home_price_breadth.svg": {
-      "sha256": "4a8e03662663d38f848530f4c9f890526e48fe441517e539881a4414684b6e2c",
+      "sha256": "b6f5e8d478cd7f9222eab8a66dbbdef2ac9dfd7c7fdecd6a81d0798b0e60ed85",
       "bytes": 227001
     }
-  },
-  "title": "地产以外的投资拖累加深，稳投资先看设备交付与项目拨款",
-  "genre": "数据点评",
-  "as_of": "2026-12-18",
-  "chart_cutoffs": {
-    "fig_03_1": "2026-11",
-    "fig_03_2": "2026-11",
-    "fig_03_3": "2026-11"
   }
 }

@@ -2,48 +2,49 @@
   "report_id": "2026-11-trade-fx",
   "period": "2026-10、2026-11",
   "cutoff": "2026-10、2026-11",
-  "vintage": "db",
-  "research_mode": "observed_data",
+  "chart_cutoffs": {
+    "fig_07_1": "2026-10",
+    "fig_07_2": "2026-11"
+  },
+  "title": "贸易顺差扩大，银行净结汇反降——人民币对篮子强于对美元",
+  "genre": "数据点评",
+  "as_of": "2026-12-18",
   "source_sha256": [
     "099ea5c486acdc03d261b82c844c5afa8c354f3abc0e799b04ee14e0af501844",
     "24d8408d5f43fc032df92c0d31dd2600fcc183c751e4dfd3952c08992952d5c8",
+    "7e35de00f77370abfb17b0d3e2a2b215dbd78587b1357686d35a45bbf24fff47",
+    "b7ec08c8bb4b525e227fabbdbdd717fd12335dffe1ec3fb88c02f529ae3d776a",
+    "eab9987dc6ff5bad04c6480f36c7379178f80be06a7f36a57522ccd6d12d68c4",
     "ebe7545c6b058a36be74365b708596f59baf30ee910079899679ea25d6ed2ff1"
   ],
   "files": {
     "assets/downloads/2026-11-trade-fx/2026-11-trade-fx-accounting-bundle.xlsx": {
-      "sha256": "d286fa170abd28952cf4e1e2e4de057bf26cbcc2b1dd65274bfbb062369a790e",
-      "bytes": 98276
+      "sha256": "62e7026f9f828363b46845ab27e8bad1f046be718519084de13c5923dac15fa4",
+      "bytes": 98375
     },
     "assets/downloads/2026-11-trade-fx/fig_07_1.xlsx": {
       "sha256": "a1b933f8b196a08936722892de7cca56d3e85e22dbd7c612d4b0e21d8d28fe81",
       "bytes": 49347
     },
     "assets/downloads/2026-11-trade-fx/fig_07_2.xlsx": {
-      "sha256": "346dd41c08e04a9892ad2db3c33d4802d5006cdb681a741a866f92fb6d11d74b",
-      "bytes": 50942
+      "sha256": "cd35aa36077502e582009257c013a27c1ad66918d0f96df322d9f4652ecb1a39",
+      "bytes": 56054
     },
     "assets/figures/2026-11-trade-fx/fig_07_1_export_markets.png": {
       "sha256": "354930439f6ce90880b194b27e330d3f8af07ff40eb2a60697748e867d0cc8b1",
       "bytes": 447985
     },
     "assets/figures/2026-11-trade-fx/fig_07_1_export_markets.svg": {
-      "sha256": "2138def5b7e8f56d1c76a9bc5d870c1e6b79f5b9f2da02f86a3f451f2a17f9a2",
+      "sha256": "626f04635a2e2450b075d4266c59fe751824fdda6e1c594f0488f035cddcdcfb",
       "bytes": 309271
     },
     "assets/figures/2026-11-trade-fx/fig_07_2_trade_fx.png": {
-      "sha256": "abede44a2a09c9a593e4f5c8aa4962a8eaaa22c3959e838615380470ccacc6d2",
-      "bytes": 745894
+      "sha256": "b7ec08c8bb4b525e227fabbdbdd717fd12335dffe1ec3fb88c02f529ae3d776a",
+      "bytes": 743351
     },
     "assets/figures/2026-11-trade-fx/fig_07_2_trade_fx.svg": {
-      "sha256": "7ad41a3e784512fd6145d5a6d722c5c90c60bd5a6aac2e3b1478fc892bfdd6a5",
-      "bytes": 189575
+      "sha256": "7e35de00f77370abfb17b0d3e2a2b215dbd78587b1357686d35a45bbf24fff47",
+      "bytes": 188962
     }
-  },
-  "title": "贸易顺差扩大，银行净结汇反降——人民币对篮子强于对美元",
-  "genre": "数据点评",
-  "as_of": "2026-12-18",
-  "chart_cutoffs": {
-    "fig_07_1": "2026-10",
-    "fig_07_2": "2026-11"
   }
 }

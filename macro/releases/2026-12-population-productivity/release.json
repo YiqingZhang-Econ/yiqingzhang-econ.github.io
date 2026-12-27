@@ -2,11 +2,13 @@
   "report_id": "2026-12-population-productivity",
   "period": "2025",
   "cutoff": "2025",
-  "vintage": [
-    "db",
-    "first"
-  ],
-  "research_mode": "observed_data",
+  "chart_cutoffs": {
+    "fig_09_1": "2025",
+    "fig_09_2": "2025"
+  },
+  "title": "“十五五”潜在增长中枢与生产率兑现条件再评估",
+  "genre": "专题研究",
+  "as_of": "2026-12-15",
   "source_sha256": [
     "8d4af70e332702f83fb505d218f84fdc0010d9d6f8270a93e01d0d2ed553ffbe",
     "b4155192685eab565fe87008f5cd4c057a4ecff3c0483712255d426bb0b98c31",
@@ -30,7 +32,7 @@
       "bytes": 535913
     },
     "assets/figures/2026-12-population-productivity/fig_09_1_growth_scenarios.svg": {
-      "sha256": "c5970fac65b7aa339f89fa40f7e14a807d822d68cf1ccac8a2b82f05857c1fe9",
+      "sha256": "ce20f682b181eafbdec5b8d7e7bc4a19c86c41ccc3b80faf764bf87cb0126b03",
       "bytes": 226656
     },
     "assets/figures/2026-12-population-productivity/fig_09_2_ages_research.png": {
@@ -41,12 +43,5 @@
       "sha256": "e84fb9b78dad53ff7e65e4c6e5f57ffd2d3f7869b8792d000e0de3633670d780",
       "bytes": 172123
     }
-  },
-  "title": "“十五五”潜在增长中枢与生产率兑现条件再评估",
-  "genre": "专题研究",
-  "as_of": "2026-12-15",
-  "chart_cutoffs": {
-    "fig_09_1": "2025",
-    "fig_09_2": "2025"
   }
 }

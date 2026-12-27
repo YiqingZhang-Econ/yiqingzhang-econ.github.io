@@ -2,13 +2,13 @@
   "report_id": "2026-11-consumption",
   "period": "2026-11、2026Q3",
   "cutoff": "2026-11、2026Q3",
-  "vintage": [
-    "db",
-    "db_20261213",
-    "first",
-    "first_20261019"
-  ],
-  "research_mode": "observed_data",
+  "chart_cutoffs": {
+    "fig_02_1": "2026-11",
+    "fig_02_2": "2026Q3"
+  },
+  "title": "汽车抵消八成非车零售增量，消费配置偏向服务与下沉必选",
+  "genre": "数据点评",
+  "as_of": "2026-12-18",
   "source_sha256": [
     "5bf3053a94ddbd39c28bb928ff76e9b0cb36da748820e4ac2953539c7b945532"
   ],
@@ -30,7 +30,7 @@
       "bytes": 599492
     },
     "assets/figures/2026-11-consumption/fig_02_1_retail.svg": {
-      "sha256": "3c111046283d1b72bc88b593fd706833d40898a6988f2fd9392c2c923b28b5b2",
+      "sha256": "705194ca36ff4385f78f5a83261a2e932653ae8a66b39411f0a8e9940432b832",
       "bytes": 265342
     },
     "assets/figures/2026-11-consumption/fig_02_2_household_apc.png": {
@@ -38,15 +38,8 @@
       "bytes": 635118
     },
     "assets/figures/2026-11-consumption/fig_02_2_household_apc.svg": {
-      "sha256": "e2c8b5f74758f3009ad5d70946b1b6fe02aa5885f4012a3b00afd151fa17e462",
+      "sha256": "17f441a44fc8e8ce08b688fc6825623d372d1d5c86a3f36842551536254a1c2f",
       "bytes": 152692
     }
-  },
-  "title": "汽车抵消八成非车零售增量，消费配置偏向服务与下沉必选",
-  "genre": "数据点评",
-  "as_of": "2026-12-18",
-  "chart_cutoffs": {
-    "fig_02_1": "2026-11",
-    "fig_02_2": "2026Q3"
   }
 }

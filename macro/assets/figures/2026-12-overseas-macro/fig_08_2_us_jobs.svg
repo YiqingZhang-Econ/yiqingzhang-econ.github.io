@@ -36,7 +36,7 @@ L 64 113.64
 z
 " style="fill: #ffffff"/>
    </g>
-   <g id="route2-zero-0">
+   <g id="series-zero-0">
     <path d="M 64 198.48123 
 L 785.6 198.48123 
 " clip-path="url(#p0bfec93a9c)" style="fill: none; stroke: #a6a8aa; stroke-width: 0.9; stroke-linecap: square"/>
@@ -3121,7 +3121,7 @@ L 64 386.96
 z
 " style="fill: #ffffff"/>
    </g>
-   <g id="route2-zero-1">
+   <g id="series-zero-1">
     <path d="M 64 564.717267 
 L 785.6 564.717267 
 " clip-path="url(#p1fe85c6f47)" style="fill: none; stroke: #a6a8aa; stroke-width: 0.9; stroke-linecap: square"/>

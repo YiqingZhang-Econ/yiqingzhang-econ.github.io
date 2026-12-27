@@ -36,7 +36,7 @@ L 64 113.64
 z
 " style="fill: #ffffff"/>
    </g>
-   <g id="route2-zero-0">
+   <g id="series-zero-0">
     <path d="M 64 223.388095 
 L 771.2 223.388095 
 " clip-path="url(#p5326b015a5)" style="fill: none; stroke: #a6a8aa; stroke-width: 0.9; stroke-linecap: square"/>
@@ -664,7 +664,8 @@ L 745.156568 146.147542
 L 750.526348 141.507943 
 L 755.896128 131.574601 
 L 761.265907 151.001976 
-L 761.265907 151.001976 
+L 766.635687 142.582488 
+L 766.635687 142.582488 
 " clip-path="url(#p5326b015a5)" style="fill: none; stroke: #518698; stroke-width: 1.7; stroke-linecap: square"/>
    </g>
    <g id="line2d_19">
@@ -2861,7 +2862,7 @@ z
 " style="stroke: #ffffff; stroke-width: 0.6"/>
     </defs>
     <g clip-path="url(#p5326b015a5)">
-     <use xlink:href="#m85d886a726" x="761.265907" y="151.001976" style="fill: #518698; stroke: #ffffff; stroke-width: 0.6"/>
+     <use xlink:href="#m85d886a726" x="766.635687" y="142.582488" style="fill: #518698; stroke: #ffffff; stroke-width: 0.6"/>
     </g>
    </g>
    <g id="PathCollection_2">
@@ -4278,7 +4279,7 @@ z
    </g>
   </g>
   <g id="text_47">
-   <!-- 结汇率降至63.1%，售汇率升至61.1%。2026年10月海关顺差1,052.8亿美元。 -->
+   <!-- 结汇率降至63.1%，售汇率升至61.1%。海关顺差1,175.2亿美元。 -->
    <g style="fill: #555759" transform="translate(19 47.504297) scale(0.105 -0.105)">
     <defs>
      <path id="MicrosoftYaHei-b91" d="M 2263 3616 
@@ -4452,70 +4453,6 @@ Q 863 -100 977 -187
 Q 1091 -275 1209 -275 
 z
 " transform="scale(0.015625)"/>
-     <path id="MicrosoftYaHei-676" d="M 119 1278 
-L 1125 1278 
-L 1125 3066 
-L 3338 3066 
-L 3338 4178 
-L 1500 4178 
-Q 1078 3419 556 2778 
-Q 394 2953 169 3128 
-Q 1056 4128 1500 5372 
-L 2013 5228 
-Q 1881 4919 1738 4628 
-L 6038 4628 
-L 6038 4178 
-L 3844 4178 
-L 3844 3066 
-L 5931 3066 
-L 5931 2628 
-L 3844 2628 
-L 3844 1278 
-L 6319 1278 
-L 6319 828 
-L 3844 828 
-L 3844 -859 
-L 3338 -859 
-L 3338 828 
-L 119 828 
-L 119 1278 
-z
-M 1619 1278 
-L 3338 1278 
-L 3338 2628 
-L 1619 2628 
-L 1619 1278 
-z
-" transform="scale(0.015625)"/>
-     <path id="MicrosoftYaHei-7c3" d="M 1603 1284 
-Q 1463 78 663 -897 
-Q 463 -703 231 -522 
-Q 838 134 1044 1041 
-Q 1188 1709 1188 2891 
-L 1188 5053 
-L 5363 5053 
-L 5363 178 
-Q 5363 -747 4481 -747 
-Q 4113 -747 3531 -734 
-Q 3500 -509 3438 -209 
-Q 4013 -247 4344 -247 
-Q 4850 -247 4850 247 
-L 4850 1284 
-L 1603 1284 
-z
-M 1653 1741 
-L 4850 1741 
-L 4850 2941 
-L 1700 2941 
-Q 1700 2316 1653 1741 
-z
-M 1700 4584 
-L 1700 3397 
-L 4850 3397 
-L 4850 4584 
-L 1700 4584 
-z
-" transform="scale(0.015625)"/>
      <path id="MicrosoftYaHei-bbf" d="M 3175 3728 
 L 4131 3728 
 L 4288 4516 
@@ -4597,29 +4534,21 @@ z
     <use xlink:href="#MicrosoftYaHei-17" transform="translate(1530.328125 0)"/>
     <use xlink:href="#MicrosoftYaHei-b" transform="translate(1588.96875 0)"/>
     <use xlink:href="#MicrosoftYaHei-6f9e" transform="translate(1677.9375 0)"/>
-    <use xlink:href="#MicrosoftYaHei-18" transform="translate(1777.9375 0)"/>
-    <use xlink:href="#MicrosoftYaHei-16" transform="translate(1836.578125 0)"/>
-    <use xlink:href="#MicrosoftYaHei-18" transform="translate(1895.21875 0)"/>
-    <use xlink:href="#MicrosoftYaHei-1c" transform="translate(1953.859375 0)"/>
-    <use xlink:href="#MicrosoftYaHei-676" transform="translate(2012.5 0)"/>
-    <use xlink:href="#MicrosoftYaHei-17" transform="translate(2112.5 0)"/>
-    <use xlink:href="#MicrosoftYaHei-16" transform="translate(2171.140625 0)"/>
-    <use xlink:href="#MicrosoftYaHei-7c3" transform="translate(2229.78125 0)"/>
-    <use xlink:href="#MicrosoftYaHei-881" transform="translate(2329.78125 0)"/>
-    <use xlink:href="#MicrosoftYaHei-4bc" transform="translate(2429.78125 0)"/>
-    <use xlink:href="#MicrosoftYaHei-bbf" transform="translate(2529.78125 0)"/>
-    <use xlink:href="#MicrosoftYaHei-65b" transform="translate(2629.78125 0)"/>
-    <use xlink:href="#MicrosoftYaHei-17" transform="translate(2729.78125 0)"/>
-    <use xlink:href="#MicrosoftYaHei-12" transform="translate(2788.421875 0)"/>
-    <use xlink:href="#MicrosoftYaHei-16" transform="translate(2812.5 0)"/>
-    <use xlink:href="#MicrosoftYaHei-1b" transform="translate(2871.140625 0)"/>
-    <use xlink:href="#MicrosoftYaHei-18" transform="translate(2929.78125 0)"/>
-    <use xlink:href="#MicrosoftYaHei-14" transform="translate(2988.421875 0)"/>
-    <use xlink:href="#MicrosoftYaHei-1e" transform="translate(3012.5 0)"/>
-    <use xlink:href="#MicrosoftYaHei-44c" transform="translate(3071.140625 0)"/>
-    <use xlink:href="#MicrosoftYaHei-9e8" transform="translate(3171.140625 0)"/>
-    <use xlink:href="#MicrosoftYaHei-4ab" transform="translate(3271.140625 0)"/>
-    <use xlink:href="#MicrosoftYaHei-6f9e" transform="translate(3371.140625 0)"/>
+    <use xlink:href="#MicrosoftYaHei-881" transform="translate(1777.9375 0)"/>
+    <use xlink:href="#MicrosoftYaHei-4bc" transform="translate(1877.9375 0)"/>
+    <use xlink:href="#MicrosoftYaHei-bbf" transform="translate(1977.9375 0)"/>
+    <use xlink:href="#MicrosoftYaHei-65b" transform="translate(2077.9375 0)"/>
+    <use xlink:href="#MicrosoftYaHei-17" transform="translate(2177.9375 0)"/>
+    <use xlink:href="#MicrosoftYaHei-12" transform="translate(2236.578125 0)"/>
+    <use xlink:href="#MicrosoftYaHei-17" transform="translate(2260.65625 0)"/>
+    <use xlink:href="#MicrosoftYaHei-1d" transform="translate(2319.296875 0)"/>
+    <use xlink:href="#MicrosoftYaHei-1b" transform="translate(2377.9375 0)"/>
+    <use xlink:href="#MicrosoftYaHei-14" transform="translate(2436.578125 0)"/>
+    <use xlink:href="#MicrosoftYaHei-18" transform="translate(2460.65625 0)"/>
+    <use xlink:href="#MicrosoftYaHei-44c" transform="translate(2519.296875 0)"/>
+    <use xlink:href="#MicrosoftYaHei-9e8" transform="translate(2619.296875 0)"/>
+    <use xlink:href="#MicrosoftYaHei-4ab" transform="translate(2719.296875 0)"/>
+    <use xlink:href="#MicrosoftYaHei-6f9e" transform="translate(2819.296875 0)"/>
    </g>
   </g>
   <g id="text_48">
@@ -6723,9 +6652,38 @@ z
    </g>
   </g>
   <g id="text_50">
-   <!-- 　　海关月度差额覆盖 2016-01 至 2026-10，银行代客数据截至 2026-11。按出口减进口计算的差额与原表差额在2018年11月相差最多，达28.44亿美元。 -->
+   <!-- 　　海关月度差额覆盖 2016-01 至 2026-11，银行代客数据截至 2026-11。按出口减进口计算的差额与原表差额在2018年11月相差最多，达28.44亿美元。 -->
    <g style="fill: #555759" transform="translate(19 622.797969) scale(0.09 -0.09)">
     <defs>
+     <path id="MicrosoftYaHei-7c3" d="M 1603 1284 
+Q 1463 78 663 -897 
+Q 463 -703 231 -522 
+Q 838 134 1044 1041 
+Q 1188 1709 1188 2891 
+L 1188 5053 
+L 5363 5053 
+L 5363 178 
+Q 5363 -747 4481 -747 
+Q 4113 -747 3531 -734 
+Q 3500 -509 3438 -209 
+Q 4013 -247 4344 -247 
+Q 4850 -247 4850 247 
+L 4850 1284 
+L 1603 1284 
+z
+M 1653 1741 
+L 4850 1741 
+L 4850 2941 
+L 1700 2941 
+Q 1700 2316 1653 1741 
+z
+M 1700 4584 
+L 1700 3397 
+L 4850 3397 
+L 4850 4584 
+L 1700 4584 
+z
+" transform="scale(0.015625)"/>
      <path id="MicrosoftYaHei-686" d="M 1550 1216 
 L 1550 1628 
 L 5469 1628 
@@ -7486,6 +7444,41 @@ L 1800 -328
 L 1800 109 
 z
 " transform="scale(0.015625)"/>
+     <path id="MicrosoftYaHei-676" d="M 119 1278 
+L 1125 1278 
+L 1125 3066 
+L 3338 3066 
+L 3338 4178 
+L 1500 4178 
+Q 1078 3419 556 2778 
+Q 394 2953 169 3128 
+Q 1056 4128 1500 5372 
+L 2013 5228 
+Q 1881 4919 1738 4628 
+L 6038 4628 
+L 6038 4178 
+L 3844 4178 
+L 3844 3066 
+L 5931 3066 
+L 5931 2628 
+L 3844 2628 
+L 3844 1278 
+L 6319 1278 
+L 6319 828 
+L 3844 828 
+L 3844 -859 
+L 3338 -859 
+L 3338 828 
+L 119 828 
+L 119 1278 
+z
+M 1619 1278 
+L 3338 1278 
+L 3338 2628 
+L 1619 2628 
+L 1619 1278 
+z
+" transform="scale(0.015625)"/>
      <path id="MicrosoftYaHei-92c" d="M 2738 4891 
 L 6025 4891 
 L 6025 -822 
@@ -7683,7 +7676,7 @@ z
     <use xlink:href="#MicrosoftYaHei-1c" transform="translate(1759.8125 0)"/>
     <use xlink:href="#MicrosoftYaHei-13" transform="translate(1818.453125 0)"/>
     <use xlink:href="#MicrosoftYaHei-17" transform="translate(1861.71875 0)"/>
-    <use xlink:href="#MicrosoftYaHei-16" transform="translate(1920.359375 0)"/>
+    <use xlink:href="#MicrosoftYaHei-17" transform="translate(1920.359375 0)"/>
     <use xlink:href="#MicrosoftYaHei-36b" transform="translate(1979 0)"/>
     <use xlink:href="#MicrosoftYaHei-b63" transform="translate(2079 0)"/>
     <use xlink:href="#MicrosoftYaHei-a67" transform="translate(2179 0)"/>

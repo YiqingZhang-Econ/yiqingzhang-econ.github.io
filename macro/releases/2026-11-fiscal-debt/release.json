@@ -2,8 +2,13 @@
   "report_id": "2026-11-fiscal-debt",
   "period": "2026-11",
   "cutoff": "2026-11",
-  "vintage": "first",
-  "research_mode": "observed_data",
+  "chart_cutoffs": {
+    "fig_05_1": "2026-11",
+    "fig_05_2": "2026-11"
+  },
+  "title": "11月财政深度点评｜土地相关支出拖累地方，跨年配置偏向中短债与信息设备",
+  "genre": "数据点评",
+  "as_of": "2026-12-18",
   "source_sha256": [
     "40d1009c78639b9785e2a9eee3d132aa6dfbad09add7ba4e346913192ab3498b"
   ],
@@ -25,7 +30,7 @@
       "bytes": 743449
     },
     "assets/figures/2026-11-fiscal-debt/fig_05_1_two_budgets.svg": {
-      "sha256": "a7dfd40714ed2a7a238f6b7a77e1d667289f9bee60a5b19ce75340f4c4cc33d0",
+      "sha256": "f7bae316d8d2856ba074264aad3ac17b03f5379550ccdfccb977a17e438f5a60",
       "bytes": 208378
     },
     "assets/figures/2026-11-fiscal-debt/fig_05_2_tax_progress.png": {
@@ -33,15 +38,8 @@
       "bytes": 566515
     },
     "assets/figures/2026-11-fiscal-debt/fig_05_2_tax_progress.svg": {
-      "sha256": "3f6d9b183555fad00b497333a83539c4c6278275c8d5690ec5b630dc7698b589",
+      "sha256": "757c3e2f04d12542966971231bca011ee0ba88cc7b612ab1c272c36ac30bfb37",
       "bytes": 314728
     }
-  },
-  "title": "11月财政深度点评｜土地相关支出拖累地方，跨年配置偏向中短债与信息设备",
-  "genre": "数据点评",
-  "as_of": "2026-12-18",
-  "chart_cutoffs": {
-    "fig_05_1": "2026-11",
-    "fig_05_2": "2026-11"
   }
 }

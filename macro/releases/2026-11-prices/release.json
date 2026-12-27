@@ -1,0 +1,115 @@
+{
+  "report_id": "2026-11-prices",
+  "period": "2026-11",
+  "cutoff": "2026-11",
+  "chart_cutoffs": {
+    "fig_04_1": "2026-11",
+    "fig_04_2": "2026-11",
+    "fig_04_3": "2026-11",
+    "fig_04_4": "2026-11",
+    "fig_04_5": "2026-11",
+    "fig_04_6": "2026-11"
+  },
+  "title": "出厂价转跌，四季度名义增长仍有价格支撑",
+  "genre": "数据点评",
+  "as_of": "2026-12-09",
+  "source_sha256": [
+    "12af0c239bc2ac311e9c77214dc6aa70406f651b5d381ba38df6dd87791e473b",
+    "14fdc083fb26ccc91d1900ac6491f38891e4aa1fbaa3b5d1c9bc27c9204dbdd1",
+    "23e60b6a98eb943dd653ac63eafb3892272b4c6f9b044491a47580be1ba58ce6",
+    "38006cc53ac30f3f4cb65dedcc4d8a21ea83ee91b7bb65516a36e8d34e368671",
+    "4b97f804e0fae51be2ee5563bfd649630c5b1462d6b794be4707805185b380a1",
+    "4cc6290603476e42d6a8f4c546ac5404cf4b644bb5306d13b4f986cdc7ec5571",
+    "51536da77d5bd7d93be8da87cc11d0d5ede3f6ab61f473f95b573a368362d0da",
+    "51a480bbe96a5b67793230d8896a71139b011d80de00872126d1957c1d0a4fbf",
+    "5ea50519e9938ffa5b73a2e5e9a3c8c97fc6c5d6ef77e457300c4fde1108d8cc",
+    "7f418399e24bdde007afb1a77b9abfd2e9358a23c357e22dc37ad4c6e5940146",
+    "7f6e5a9ec5f9fd63bf63a1dc2bdaccd9708d3a081d898b12befcf2c62e3ac678",
+    "836d0aecaa51c7264ea0d907d7ef6cf8af2deb6539ef8472d5b75a2a817dcec2",
+    "8c3cae4658686806fc6d37bb451f5ed9c181a188135031495b2787e68c5dc79c",
+    "91d55b22513065ede003c432dae59581a1e05c1a98854ad7836f0193fa0e2405",
+    "a150de9b75db8938ec93176f868d8de3f2b196b7e595472dd0453db6c5ac610f",
+    "b058a813d16b7732f1385312d503064e01df4c46f957f3d9af053af06fe20029",
+    "c828ed38bf9a33ff101188d6872eb67777e024d7674a1bf7638e7455c8c7a7be",
+    "ce23f6e7f95ead6266aa79953d76f9791dbae3ff69e36d0d8ff7caea3db48aed",
+    "e9a57a643cee02dc82ba3fcb8b32b1c2ef96ceaa50add45d0d3125c3e8d644e8"
+  ],
+  "files": {
+    "assets/downloads/2026-11-prices/2026-11-prices-accounting-bundle.xlsx": {
+      "sha256": "af53c6e85ceea6ef3e4151bb017678f21ca6699ea5185c961eb6d2e180e5c547",
+      "bytes": 13099
+    },
+    "assets/downloads/2026-11-prices/fig_04_1.xlsx": {
+      "sha256": "701167b307c60da73fa8e67241d3e44b92202eed0915cc33b89ca0f1fa6f35c3",
+      "bytes": 8691
+    },
+    "assets/downloads/2026-11-prices/fig_04_2.xlsx": {
+      "sha256": "9aeb8cd7e83a1a87bf3cd394d993fa8bb3b5ab11c30e7076f0331d5ef0c4d8b9",
+      "bytes": 11593
+    },
+    "assets/downloads/2026-11-prices/fig_04_3.xlsx": {
+      "sha256": "9234a9092daa3b0e1161a622b923b10328e7c704245128c70d627f7610de633b",
+      "bytes": 8250
+    },
+    "assets/downloads/2026-11-prices/fig_04_4.xlsx": {
+      "sha256": "de5445b4a30727dc772393d88eee9b7eb6d2e47929fbe098b28f989f66d71af1",
+      "bytes": 7615
+    },
+    "assets/downloads/2026-11-prices/fig_04_5.xlsx": {
+      "sha256": "95e6d148aca6134b5042423bac608cca457a7be9eff8843b234bdcad5be28b88",
+      "bytes": 7967
+    },
+    "assets/downloads/2026-11-prices/fig_04_6.xlsx": {
+      "sha256": "9c1151f1440027b9a04b9df1db510d413285a50265f5694a6927e519d4facd57",
+      "bytes": 10122
+    },
+    "assets/figures/2026-11-prices/fig_04_1_cpi_seasonality_and_contribution.png": {
+      "sha256": "7f6e5a9ec5f9fd63bf63a1dc2bdaccd9708d3a081d898b12befcf2c62e3ac678",
+      "bytes": 311220
+    },
+    "assets/figures/2026-11-prices/fig_04_1_cpi_seasonality_and_contribution.svg": {
+      "sha256": "51536da77d5bd7d93be8da87cc11d0d5ede3f6ab61f473f95b573a368362d0da",
+      "bytes": 146923
+    },
+    "assets/figures/2026-11-prices/fig_04_2_ppi_industry_oil_coal.png": {
+      "sha256": "ce23f6e7f95ead6266aa79953d76f9791dbae3ff69e36d0d8ff7caea3db48aed",
+      "bytes": 496974
+    },
+    "assets/figures/2026-11-prices/fig_04_2_ppi_industry_oil_coal.svg": {
+      "sha256": "c828ed38bf9a33ff101188d6872eb67777e024d7674a1bf7638e7455c8c7a7be",
+      "bytes": 239123
+    },
+    "assets/figures/2026-11-prices/fig_04_3_cpi_ppi_carryover_newprice.png": {
+      "sha256": "e9a57a643cee02dc82ba3fcb8b32b1c2ef96ceaa50add45d0d3125c3e8d644e8",
+      "bytes": 335996
+    },
+    "assets/figures/2026-11-prices/fig_04_3_cpi_ppi_carryover_newprice.svg": {
+      "sha256": "8c3cae4658686806fc6d37bb451f5ed9c181a188135031495b2787e68c5dc79c",
+      "bytes": 145350
+    },
+    "assets/figures/2026-11-prices/fig_04_4_ppi_breadth_vs_pmi_prices.png": {
+      "sha256": "23e60b6a98eb943dd653ac63eafb3892272b4c6f9b044491a47580be1ba58ce6",
+      "bytes": 424939
+    },
+    "assets/figures/2026-11-prices/fig_04_4_ppi_breadth_vs_pmi_prices.svg": {
+      "sha256": "b058a813d16b7732f1385312d503064e01df4c46f957f3d9af053af06fe20029",
+      "bytes": 144878
+    },
+    "assets/figures/2026-11-prices/fig_04_5_pork_beef_cycle.png": {
+      "sha256": "5ea50519e9938ffa5b73a2e5e9a3c8c97fc6c5d6ef77e457300c4fde1108d8cc",
+      "bytes": 346128
+    },
+    "assets/figures/2026-11-prices/fig_04_5_pork_beef_cycle.svg": {
+      "sha256": "91d55b22513065ede003c432dae59581a1e05c1a98854ad7836f0193fa0e2405",
+      "bytes": 108262
+    },
+    "assets/figures/2026-11-prices/fig_04_6_ppi_cpi_pmi_seasonality.png": {
+      "sha256": "a150de9b75db8938ec93176f868d8de3f2b196b7e595472dd0453db6c5ac610f",
+      "bytes": 550989
+    },
+    "assets/figures/2026-11-prices/fig_04_6_ppi_cpi_pmi_seasonality.svg": {
+      "sha256": "14fdc083fb26ccc91d1900ac6491f38891e4aa1fbaa3b5d1c9bc27c9204dbdd1",
+      "bytes": 184380
+    }
+  }
+}

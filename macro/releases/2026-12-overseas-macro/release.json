@@ -1,23 +1,27 @@
 {
   "report_id": "2026-12-overseas-macro",
   "period": "2026-11、2026-12",
-  "cutoff": "2026-11、2026-12-18",
-  "vintage": [
-    "db",
-    "db_20261218",
-    "db_20261221",
-    "first"
-  ],
-  "research_mode": "observed_data",
+  "cutoff": "2026-11、2026-12-24",
+  "chart_cutoffs": {
+    "fig_08_1": "2026-11",
+    "fig_08_2": "2026-11",
+    "fig_08_3": "2026-12-24"
+  },
+  "title": "美国12月加息后，1月料按兵不动，美债宜小幅拉长久期",
+  "genre": "海外点评",
+  "as_of": "2026-12-16",
   "source_sha256": [
+    "0cd352ea1e524a2f1c84e66302066995fff8869775a68629d33ee9ae9e31b0b8",
     "843403a8cc26161c950868a2f721d588e2f52f350ce75c11ec0c163d03dc7ac3",
+    "a16bb2982b4517aca5d5462bdff4d7d46338a44af7ce2fc0794b96aea331af99",
     "af0348cb1f9b832d3103de7bc8c2ddcb9d65c7981aa64577128c478d2104885a",
+    "c31add561d097d79b78dfdd906f1d55f5136f0a1b705f80b3215462dcd030afd",
     "ebfb79ccb6aff0d9a2f8c582a9cb5f7f56df776e5af935b7f300c1bc81d3ba90"
   ],
   "files": {
     "assets/downloads/2026-12-overseas-macro/2026-12-overseas-macro-accounting-bundle.xlsx": {
-      "sha256": "a0989a087fb4dbfc2903f46a90b1b2aaabffe5cd978050c1d61a3d6ce8984370",
-      "bytes": 148785
+      "sha256": "5ec492a943fafb71e7307bfb7b2e93a14cec098af940412c1ed8b8a3d02ba3d0",
+      "bytes": 148959
     },
     "assets/downloads/2026-12-overseas-macro/fig_08_1.xlsx": {
       "sha256": "20e9ccf70ce951c72fde6bc6be0aea6fd7e643520f96777733d763fcc5f61e6a",
@@ -28,15 +32,15 @@
       "bytes": 15469
     },
     "assets/downloads/2026-12-overseas-macro/fig_08_3.xlsx": {
-      "sha256": "2728234e5584f8804f31b87deaf7e4ae1308c335b47d9569763840eacceef286",
-      "bytes": 102232
+      "sha256": "d6e287a5480c5ace6e2c8fb89314acd5d0d2bbb399db836897e9631d6f456b1b",
+      "bytes": 103934
     },
     "assets/figures/2026-12-overseas-macro/fig_08_1_us_cpi.png": {
       "sha256": "54ff88cb1cf510e528842384093bba183d26af75d56c20314b6e02c18ae22d75",
       "bytes": 536930
     },
     "assets/figures/2026-12-overseas-macro/fig_08_1_us_cpi.svg": {
-      "sha256": "eb2273e65eec2fd35eceba1f883a5acaf3445cd2797aec920ed798a07b8a8545",
+      "sha256": "d36f4bb0975a66a1679ab00de2415926ac47a12d34bc328a8de243a937c77e4c",
       "bytes": 312144
     },
     "assets/figures/2026-12-overseas-macro/fig_08_2_us_jobs.png": {
@@ -44,24 +48,16 @@
       "bytes": 774842
     },
     "assets/figures/2026-12-overseas-macro/fig_08_2_us_jobs.svg": {
-      "sha256": "85f1474bc3397f465b7be26e4280f610e0a8e923b81f6caaa17d7e426b5e865a",
+      "sha256": "b18d930ceaf43181b30557ee69fe18346ccb8da9ee0140bad6094891f6a807c5",
       "bytes": 272929
     },
     "assets/figures/2026-12-overseas-macro/fig_08_3_ust_curve.png": {
-      "sha256": "a2413c64a4eebec403d0cb85bb178b46e6645e10a896b8b09ad0ca5006d3b511",
-      "bytes": 515515
+      "sha256": "0cd352ea1e524a2f1c84e66302066995fff8869775a68629d33ee9ae9e31b0b8",
+      "bytes": 512641
     },
     "assets/figures/2026-12-overseas-macro/fig_08_3_ust_curve.svg": {
-      "sha256": "5dae1ddb73d39a018abc3b2fc6cd97cc9280642444538497bc124de302245a94",
-      "bytes": 284557
+      "sha256": "c31add561d097d79b78dfdd906f1d55f5136f0a1b705f80b3215462dcd030afd",
+      "bytes": 283897
     }
-  },
-  "title": "美国12月加息后，1月料按兵不动，美债宜小幅拉长久期",
-  "genre": "海外点评",
-  "as_of": "2026-12-16",
-  "chart_cutoffs": {
-    "fig_08_1": "2026-11",
-    "fig_08_2": "2026-11",
-    "fig_08_3": "2026-12-18"
   }
 }
