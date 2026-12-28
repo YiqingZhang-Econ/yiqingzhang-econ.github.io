@@ -38,7 +38,7 @@
   const chartPath = url => url.href.startsWith(absolute("assets/figures/")) &&
     /\.(svg|png)$/i.test(url.pathname) ? url.pathname.slice(root.pathname.length) : "";
 
-  // Only the two indexes and the ten known local data files may run as scripts.
+  // Shared navigation data never includes the on-demand history files.
   function scriptData(path, priority, job) {
     return new Promise((resolve, reject) => {
       if (!dataFiles.has(path)) return reject(new Error("Unknown data file"));
@@ -405,6 +405,390 @@
     catch { return null; }
   }
 
+    let seriesPanelCount = 0;
+
+  function renderSeries(box, item, copy, signal) {
+    if (signal.aborted) return;
+    const {pts, n:name, u:unit, f:freq, src} = item;
+    const key = "series-" + (++seriesPanelCount);
+    const [latest, value] = pts[pts.length - 1];
+    const single = pts.length === 1;
+    const frequency = ({D:"日度", W:"周度", M:"月度", Q:"季度", H:"半年度", A:"年度", "旬":"旬度"})[freq] || freq;
+    const headline = new Intl.NumberFormat("zh-CN", {maximumFractionDigits:4});
+    const precise = new Intl.NumberFormat("zh-CN", {maximumSignificantDigits:14});
+    const shown = Math.abs(value) < .0001 ? precise.format(value) : headline.format(value);
+
+    // Use period ends, including the last day of February, to get (t − years, t].
+    function endDate(period, years = 0) {
+      const [year, month, day] = period.split("-");
+      const y = Number(year) - years;
+      if (!month) return Date.UTC(y, 11, 31);
+      if (/^[QS]/.test(month)) return Date.UTC(y, Number(month[1]) * (month[0] === "Q" ? 3 : 6), 0);
+      const m = Number(month);
+      if (!day || day === "T3") return Date.UTC(y, m, 0);
+      const d = day[0] === "T" ? Number(day[1]) * 10 : Number(day);
+      return Math.min(Date.UTC(y, m - 1, d), Date.UTC(y, m, 0));
+    }
+    const dates = pts.map(([period]) => endDate(period));
+    const windows = new Map();
+    for (const years of [3, 10]) {
+      const cutoff = endDate(latest, years);
+      const start = dates.findIndex(d => d > cutoff);
+      if (start > 0 && start < pts.length - 1 && start !== windows.get("3")) windows.set(String(years), start);
+    }
+    windows.set("all", 0);
+    const filters = windows.size < 2 ? "" :
+      `<div class="series-windows" role="group" aria-label="观测窗口">${Array.from(windows.keys(), win =>
+        `<button type="button" data-years="${win}" aria-pressed="${win === "all"}">${win === "all" ? "全部" : "近 " + win + " 年"}</button>`
+      ).join("")}</div>`;
+    box.innerHTML = `
+      <div class="series-head${single ? " series-single" : ""}">
+        <div class="series-titles">
+          <h4>${escHtml(name)}</h4>
+          <div class="series-meta"><span>${escHtml(frequency)}</span><span class="series-period"></span></div>
+        </div>
+        <div class="series-latest">
+          <div>${single ? "单期实测" : "最新一期"}　${escHtml(latest)}</div>
+          <div class="series-number"><strong class="series-value" title="${value}">${shown}</strong>
+          <span>${escHtml(unit)}</span></div>
+        </div>
+      </div>
+      <div class="series-tools">
+        ${filters}
+        <div class="series-actions">
+          <button type="button" data-action="details" aria-expanded="false" aria-controls="${key}-details">数据明细</button>
+          <button type="button" data-action="copy" title="复制当前区间，可粘贴至表格">复制 TSV</button>
+          <button type="button" data-action="csv" title="下载当前区间">下载 CSV</button>
+          <span role="status"></span>
+        </div>
+      </div>
+      ${single ? "" : `
+        <div class="series-axis-unit" hidden>单位　${escHtml(unit)}</div>
+        <div class="series-plot">
+          <svg class="series-chart" role="slider" tabindex="0" aria-valuemin="1"
+               aria-label="${escHtml(name)}，左右键切换期次"></svg>
+          <div class="series-tooltip" hidden aria-hidden="true"></div>
+        </div>
+        <div class="series-help">悬停、轻触或用左右键查看各期数值</div>`}
+      <div class="series-details" id="${key}-details" hidden tabindex="0" role="region" aria-label="数据明细"></div>
+      <div class="series-notes">
+        <div><b>序列来源</b>${escHtml(src)}</div>
+        ${item.scope ? `<div><b>口径</b>${escHtml(item.scope)}</div>` : ""}
+        <div class="series-sample"></div>
+      </div>`;
+    const find = selector => one(selector, box);
+    const svg = find(".series-chart"), tip = find(".series-tooltip");
+    const details = find(".series-details"), status = find('[role="status"]');
+    let start = 0, count = pts.length, selected = count - 1;
+    let chartWidth, xs, ys;
+
+    function showDetails() {
+      if (details.hidden || details.firstChild) return;
+      const rows = pts.slice(start).map(([date, v]) =>
+        `<tr><td>${escHtml(date)}</td><td data-value="${v}">${precise.format(v)}</td></tr>`);
+      details.innerHTML = `<table aria-label="${escHtml(name)}">
+        <thead><tr><th scope="col">期次</th><th scope="col">数值${unit ? "（" + escHtml(unit) + "）" : ""}</th></tr></thead>
+        <tbody>${rows.join("")}</tbody></table>`;
+      details.scrollTop = 0;
+    }
+
+    // Preserve numeric precision. Treat all metadata as text in spreadsheets.
+    function exportText(separator) {
+      function cell(raw) {
+        if (typeof raw === "number") return String(raw);
+        const text = String(raw ?? "").replace(/[\t\r\n]/g, " ").replace(/^(?=\s*[=+@-])/, "'");
+        return separator === "," && /[",]/.test(text) ? '"' + text.replace(/"/g, '""') + '"' : text;
+      }
+      const row = values => values.map(cell).join(separator);
+      return [row(["期次", "数值", "单位", "指标", "频率", "来源"]),
+        ...pts.slice(start).map(([d, v]) => row([d, v, unit, name, freq, src]))].join("\r\n");
+    }
+    function download() {
+      const file = new Blob(["\uFEFF", exportText(",")], {type:"text/csv;charset=utf-8"});
+      const url = URL.createObjectURL(file), link = document.createElement("a");
+      link.href = url;
+      const base = name.replace(/[<>:"/\\|?*\x00-\x1f]/g, "_").slice(0, 72);
+      link.download = base + "_" + (single ? "" : pts[start][0] + "_") + latest + ".csv";
+      try { link.click(); }
+      finally { setTimeout(() => URL.revokeObjectURL(url), 1500); }
+    }
+    box.addEventListener("click", async event => {
+      const button = event.target.closest("button");
+      if (!button) return;
+      const {action, years} = button.dataset;
+      if (years) {
+        if (windows.get(years) === start) return;
+        for (const b of all("[data-years]", box)) b.setAttribute("aria-pressed", String(b === button));
+        start = windows.get(years);
+        count = pts.length - start;
+        selected = count - 1;
+        status.textContent = "";
+        find("textarea")?.remove();
+        details.replaceChildren();
+        refresh();
+      } else if (action === "details") {
+        details.hidden = !details.hidden;
+        button.setAttribute("aria-expanded", String(!details.hidden));
+        button.textContent = details.hidden ? "数据明细" : "收起明细";
+        showDetails();
+      } else if (action === "copy") {
+        const from = start, text = exportText("\t");
+        let copied = false;
+        try { copied = await copy(text); } catch {}
+        if (signal.aborted || start !== from) return;
+        find("textarea")?.remove();
+        status.textContent = copied ? `已复制 ${count} 期，可粘贴到 Excel` : "请全选下方文本复制";
+        if (!copied) {
+          const input = document.createElement("textarea");
+          input.setAttribute("aria-label", "复制当前观测数据");
+          input.value = text;
+          input.readOnly = true;
+          details.before(input);
+          input.select();
+        }
+      } else if (action === "csv") {
+        try { download(); status.textContent = `已生成 ${count} 期数据`; }
+        catch { status.textContent = "当前环境无法下载，请使用复制 TSV"; }
+      }
+    }, {signal});
+
+    function refresh() {
+      find(".series-period").textContent = single ? "1 期" : `${pts[start][0]} 至 ${latest}　·　${count} 期`;
+      const note = single ? "仅有 1 期观测，无法判断趋势。" :
+        (count < 12 ? `当前仅 ${count} 期，短样本不足以判断长期趋势。` : "") +
+        (count <= 8 ? "各柱按观测期次等距排列，缺期未补值。" : "按观测日期连线，缺期未补值。");
+      find(".series-sample").textContent = note;
+      showDetails();
+      if (svg) draw();
+    }
+
+    // Find the closest observation in pixel space, including irregularly spaced dates.
+    function nearest(x) {
+      let lo = 0, hi = count - 1;
+      while (lo < hi) {
+        const mid = (lo + hi) >> 1;
+        if (xs[mid] < x) lo = mid + 1;
+        else hi = mid;
+      }
+      return lo && x - xs[lo - 1] < xs[lo] - x ? lo - 1 : lo;
+    }
+
+    function draw() {
+      const w = chartWidth = Math.max(160, svg.parentElement.clientWidth || 760);
+      const h = Math.round(Math.max(220, Math.min(328, w * .4)));
+      svg.setAttribute("viewBox", `0 0 ${w} ${h}`);
+      svg.setAttribute("aria-valuemax", count);
+      const bars = count <= 8;
+      const values = pts.slice(start).map(point => point[1]);
+      let min = Math.min(...values), max = Math.max(...values);
+      if (bars) { min = Math.min(0, min); max = Math.max(0, max); }
+      if (min === max) {
+        const pad = Math.abs(min) * .1 || 1;
+        min -= pad; max += pad;
+      }
+      const rough = (max - min) / (w < 460 ? 4 : 5);
+      const order = 10 ** Math.floor(Math.log10(rough));
+      const step = order * [1, 2, 2.5, 5, 10].find(n => n * order >= rough);
+      const first = Math.floor(min / step + 1e-9), last = Math.ceil(max / step - 1e-9);
+      const ticks = Array.from({length:last - first + 1}, (_, i) => (first + i) * step);
+      svg.innerHTML = "<text></text>";
+      const probe = svg.firstChild;
+      const measure = label => {
+        probe.textContent = label;
+        return Math.ceil(probe.getComputedTextLength?.() || label.length * 8);
+      };
+      let yLabels = ticks.map(v => precise.format(v));
+      const axisWidth = () => Math.max(...yLabels.map(measure));
+      if (axisWidth() > w * .38) {
+        for (let digits = 1; digits <= 14; digits++) {
+          const alt = ticks.map(v => v ? v.toExponential(digits) : "0");
+          if (new Set(alt).size === ticks.length) {
+            if (Math.max(...alt.map(measure)) < axisWidth()) yLabels = alt;
+            break;
+          }
+        }
+      }
+      const withUnit = unit && axisWidth() + measure(" " + unit) < Math.min(w * .34, 140);
+      if (withUnit) yLabels = yLabels.map(v => v + " " + unit);
+      const longUnit = unit && measure(unit) > w;
+      find(".series-axis-unit").hidden = !longUnit;
+      const left = axisWidth() + 10, right = w - 8;
+      const top = !withUnit && unit && !longUnit ? 36 : 13, bottom = h - 31;
+      const y = v => bottom - (v / step - first) / (last - first) * (bottom - top);
+      const slot = (right - left) / count;
+      const duration = dates[pts.length - 1] - dates[start];
+      xs = values.map((_, i) => bars ? left + (i + .5) * slot :
+        left + (right - left) * (dates[start + i] - dates[start]) / duration);
+      ys = values.map(y);
+      const grid = ticks.map((tick, i) => {
+        const axis = tick === 0 ? (min < 0 && max > 0 ? "series-zero" : "series-base") : "series-grid";
+        return `<g transform="translate(0 ${y(tick)})"><path class="${axis}" d="M${left} 0H${right}"/>
+          <text x="${left - 9}" y="4" text-anchor="end">${escHtml(yLabels[i])}</text></g>`;
+      });
+      if (!withUnit && unit && !longUnit) grid.push(`<text x="0" y="13">${escHtml(unit)}</text>`);
+
+      // Reserve the latest date first. Measure real text before placing other ticks.
+      const capacity = Math.min(count, 10, Math.max(2, Math.floor((right - left) / (measure(latest) + 26)) + 1));
+      const labels = [];
+      let limit = w;
+      for (let k = capacity - 1; k >= 0; k--) {
+        const i = nearest(xs[0] + (xs[count - 1] - xs[0]) * k / (capacity - 1));
+        const date = pts[start + i][0], width = measure(date);
+        const x = Math.max(0, Math.min(w - width, xs[i] - width / 2));
+        if (x + width > limit) continue;
+        labels.unshift(`<text class="series-date" x="${x}" y="${h - 8}">${escHtml(date)}</text>`);
+        limit = x - 12;
+      }
+      grid.push(...labels);
+      let marks;
+      if (bars) {
+        const width = Math.min(slot * .56, 70), base = y(0);
+        marks = ys.map((py, i) => `<rect class="series-bar" x="${xs[i] - width / 2}" y="${Math.min(py, base)}"
+          width="${width}" height="${Math.abs(py - base)}"/>`).join("");
+        marks += ys.map((py, i) => py === base ?
+          `<path class="series-bar-zero" d="M${xs[i] - width / 2} ${base}h${width}"/>` : "").join("");
+      } else {
+        const path = "M" + xs.map((px, i) => px.toFixed(2) + " " + ys[i].toFixed(2)).join("L");
+        marks = `<defs><linearGradient id="${key}-fill" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="var(--red)" stop-opacity=".19"/>
+            <stop offset="1" stop-color="var(--red)" stop-opacity=".015"/>
+          </linearGradient></defs>
+          <path d="${path}V${bottom}H${left}Z" fill="url(#${key}-fill)"/>
+          <path d="${path}" class="series-line"/>`;
+      }
+      svg.innerHTML = grid.join("") + marks + `
+        <circle class="series-last" cx="${xs[count - 1]}" cy="${ys[count - 1]}" r="4.5"/>
+        <g class="series-cursor" visibility="hidden">
+          <path d="M0 ${top}V${bottom}"/><path d="M${left} 0H${right}"/><circle r="5"/>
+        </g>`;
+      select(selected, document.activeElement === svg);
+    }
+
+    function select(index, visible = true) {
+      selected = Math.max(0, Math.min(count - 1, index));
+      const [period, number] = pts[start + selected];
+      const label = `${period}｜${precise.format(number)} ${unit || ""}`.trim();
+      svg.setAttribute("aria-valuenow", selected + 1);
+      svg.setAttribute("aria-valuetext", label);
+      const cursor = find(".series-cursor");
+      cursor.setAttribute("visibility", visible ? "visible" : "hidden");
+      tip.hidden = !visible;
+      if (!visible) return;
+      const x = xs[selected], y = ys[selected];
+      cursor.children[0].setAttribute("transform", `translate(${x} 0)`);
+      cursor.children[1].setAttribute("transform", `translate(0 ${y})`);
+      cursor.children[2].setAttribute("transform", `translate(${x} ${y})`);
+      tip.textContent = label;
+      const width = tip.offsetWidth, height = tip.offsetHeight;
+      tip.style.left = Math.max(0, x + 12 + width <= chartWidth ? x + 12 : x - width - 12) + "px";
+      tip.style.top = (y > height + 15 ? y - height - 13 : y + 13) + "px";
+    }
+
+    refresh();
+    if (!svg) return;
+    function inspect(event) {
+      const rect = svg.getBoundingClientRect();
+      const i = nearest((event.clientX - rect.left) * chartWidth / (rect.width || chartWidth));
+      if (tip.hidden || i !== selected) select(i);
+    }
+    function hide() { select(selected, false); }
+    svg.addEventListener("focus", () => select(selected), {signal});
+    svg.addEventListener("blur", hide, {signal});
+    svg.addEventListener("pointerdown", inspect, {signal});
+    svg.addEventListener("pointermove", inspect, {signal});
+    svg.addEventListener("pointercancel", hide, {signal});
+    svg.addEventListener("pointerleave", e => { if (e.pointerType !== "touch") hide(); }, {signal});
+    svg.addEventListener("keydown", e => {
+      if (e.key === "Escape") return hide();
+      const next = {ArrowLeft:selected - 1, ArrowRight:selected + 1, ArrowUp:selected + 1,
+        ArrowDown:selected - 1, Home:0, End:count - 1}[e.key];
+      if (next === undefined) return;
+      e.preventDefault();
+      select(next);
+    }, {signal});
+    if (typeof ResizeObserver !== "undefined") {
+      const observer = new ResizeObserver(([entry]) => {
+        if (!signal.aborted && entry.contentRect.width && svg.parentElement.clientWidth !== chartWidth) draw();
+      });
+      observer.observe(svg.parentElement);
+      signal.addEventListener("abort", () => observer.disconnect(), {once:true});
+    } else window.addEventListener("resize", draw, {signal});
+  }
+
+
+  // Keep history outside the idle queue. A callback must come from the exact
+  // script we inserted, including when several buckets finish out of order.
+  const received = new WeakMap(), seriesJobs = new Map();
+  globalThis.__portalSeries = message => received.get(document.currentScript)?.(message);
+  const rangeFile = /^r[0-9]{2,4}\.js$/;
+  const bucketFile = /^(?:0[1-9]|10)\/b[0-9]{3,5}\.js$/;
+  function seriesFile(name, signal) {
+    signal?.throwIfAborted();
+    if (typeof name !== "string" ||
+        !(name === "series_manifest.js" || rangeFile.test(name) || bucketFile.test(name)))
+      throw new Error("未知的时序文件");
+    if (seriesJobs.has(name)) return seriesJobs.get(name);
+    const job = new Promise((resolve, reject) => {
+      const script = document.createElement("script");
+      let result;
+      const finish = ok => {
+        clearTimeout(timer);
+        signal?.removeEventListener("abort", fail);
+        received.delete(script);
+        script.onload = script.onerror = null;
+        script.remove();
+        if (ok && result) resolve(result);
+        else reject(new Error("时序文件未能读取"));
+      };
+      const fail = () => finish(false);
+      const timer = setTimeout(fail, 15000);
+      signal?.addEventListener("abort", fail, {once:true});
+      received.set(script, message => {
+        if (Array.isArray(message) && message[0] === name) result = message[1];
+      });
+      script.async = true;
+      script.src = absolute("assets/series/" + name);
+      script.onload = () => finish(true);
+      script.onerror = fail;
+      document.head.append(script);
+    });
+    seriesJobs.set(name, job);
+    job.catch(() => seriesJobs.delete(name));
+    return job;
+  }
+
+  async function readSeries(row, pageSignal, signal) {
+    const id = row.id, manifest = "series_manifest.js";
+    const invalid = names => {
+      for (const name of names) seriesJobs.delete(name);
+      throw new Error("观测记录不完整");
+    };
+    const rootData = await seriesFile(manifest, pageSignal);
+    signal.throwIfAborted();
+    const range = Array.isArray(rootData.ranges) && rootData.ranges.find(r =>
+      Array.isArray(r) && r[0] <= id && id <= r[1]);
+    if (!range || typeof range[2] !== "string" || !rangeFile.test(range[2])) invalid([manifest]);
+    const page = await seriesFile(range[2], pageSignal);
+    signal.throwIfAborted();
+    const names = Object.hasOwn(page, id) && page[id];
+    const sector = row.p.slice(0, 2);
+    if (!Array.isArray(names) || !names.length || new Set(names).size !== names.length ||
+        !names.every(k => typeof k === "string" && bucketFile.test(k) && k.startsWith(sector + "/")))
+      invalid([range[2]]);
+    const buckets = await Promise.all(names.map(k => seriesFile(k, pageSignal)));
+    signal.throwIfAborted();
+    const items = buckets.map((bucket, i) => {
+      const match = Array.isArray(bucket) && bucket.filter(r => r?.id === id && r.s === sector);
+      if (match.length !== 1 || !Array.isArray(match[0].pts)) invalid([names[i]]);
+      return match[0];
+    });
+    const pts = items.flatMap(part => part.pts);
+    if (pts.length !== row.hs[0] || pts[0]?.[0] !== row.hs[1] || pts.at(-1)?.[0] !== row.hs[2] ||
+        pts.some((p,i) => !Array.isArray(p) || typeof p[0] !== "string" || !Number.isFinite(p[1]) ||
+          (i && pts[i-1][0] >= p[0]))) invalid(names);
+    return {...items[0], pts};
+  }
+
   function mount(signal, savedDictionary) {
     const on = (el,type,fn,opts={}) => el.addEventListener(type,fn,{...opts,signal});
     function observe(el, fn) {
@@ -625,6 +1009,8 @@
     if (isDictionary && Array.isArray(window.DICT_INDEX)) {
       const idxList = window.DICT_INDEX;
       const rows = new Map(idxList.map(row => [row.id,row]));
+      // Keep legacy bookmarks for the repricing indicator working.
+      const publicCode = id => id.replace(/^mortgage_batch(?=_interest_relief$)/, "mortgage_bulk");
       const backlinks = portalData.backlinks || {};
       const listBox = one("#dict-list");
       const pagerBox = one("#dict-pager");
@@ -636,9 +1022,11 @@
       const label = value => value.replace(/^([0-9]{2})_/, "$1 ");
       function renderCardHtml(row, openNow = false) {
         const meta = [label(row.p), label(row.c), row.pr === "核心主干" ? "核心指标" : "专题指标", row.t].join(" · ");
+        const tag = row.hs ? '<span class="series-tag">' +
+          (row.hs[0] === 1 ? "单期观测 · " : "可查走势 · 至 ") + escHtml(row.hs[2]) + '</span>' : "";
         return `<details class="card indicator${openNow ? " located" : ""}" id="${escHtml(row.id)}"${openNow ? " open" : ""}>
-  <summary><span><strong>${escHtml(row.n)}</strong><small>${escHtml(meta)}</small></span>
-  <span class="badge">${escHtml(row.bg)}</span></summary>
+  <summary><span><strong>${escHtml(row.n)}${tag}</strong><small>${escHtml(meta)}</small></span>
+  <span class="badge" title="关联图表的数据覆盖状态">${escHtml(row.bg)}</span></summary>
   <div class="indicator-data" aria-live="polite"></div></details>`;
       }
 
@@ -663,12 +1051,54 @@
           `<a href="./${escHtml(cpage)}#recipe-${escHtml(rid)}">${escHtml(rtitle)}</a>`
         ).join("　");
         return `<p><b>别名</b>　${escHtml(aliases)}　<b>关联板块</b>　${escHtml(rels)}</p>
-  <p><b>来源</b>　${escHtml(d.source_and_tier || "—")}</p>
+  <p><b>${rows.get(d.id)?.hs ? "字典参考来源" : "来源"}</b>　${escHtml(d.source_and_tier || "—")}</p>
   <p><b>加工口径</b>　${escHtml(d.processing || "—")}</p>
   ${scopes}
   <p class="guard">${pit}</p>${serHtml}
   ${blinks ? `<div class="backlinks"><b>相关图表方法</b>　${blinks}</div>` : ""}
   `;
+      }
+
+      const panels = new Map();
+      function disposePanels(parent) {
+        for (const [panel, controller] of panels) {
+          if (parent && !parent.contains(panel)) continue;
+          controller.abort();
+          panels.delete(panel);
+        }
+      }
+      signal?.addEventListener("abort", () => disposePanels(), {once:true});
+
+      function offerSeries(box, row) {
+        const [count, first, last] = row.hs;
+        const panel = document.createElement("div");
+        panel.className = "series-panel";
+        const preview = document.createElement("div");
+        preview.className = "series-preview";
+        preview.innerHTML = `<div><b>最新观测　${escHtml(last)}</b>
+          <span>${count === 1 ? "仅 1 期观测" : escHtml(first) + " 至 " + escHtml(last) + "　·　" + count.toLocaleString() + " 期"}</span></div>
+          <button type="button" class="series-open">${count === 1 ? "查看观测数值" : "查看历史走势"}</button>`;
+        panel.append(preview);
+        box.prepend(panel);
+        const button = one("button", preview);
+        button.onclick = async () => {
+          if (button.disabled || !panel.isConnected) return;
+          const controller = new AbortController();
+          panels.set(panel, controller);
+          button.disabled = true;
+          button.textContent = "正在读取…";
+          try {
+            const item = await readSeries(row, signal, controller.signal);
+            if (!panel.isConnected || controller.signal.aborted) return;
+            renderSeries(panel, item, copy, controller.signal);
+          } catch {
+            if (controller.signal.aborted || !panel.isConnected) return;
+            disposePanels(panel);
+            panel.replaceChildren(preview);
+            button.disabled = false;
+            button.textContent = "读取失败，点击重试";
+          }
+        };
       }
 
       // The index contains every search field. Only an expanded entry needs
@@ -687,6 +1117,7 @@
           }
           if (signal?.aborted || !card.isConnected) return;
           box.innerHTML = detailContent(window.DICT_SHARDS[code][card.id]);
+          if (row.hs) offerSeries(box, row);
           box.dataset.status = "ready";
         } catch {
           if (signal?.aborted || !card.isConnected) return;
@@ -718,6 +1149,7 @@
         curPage = Math.min(Math.max(1, pageNum), totalPages);
         const start = (curPage - 1) * PAGE_SIZE;
         const slice = filtered.slice(start, start + PAGE_SIZE);
+        disposePanels(listBox);
         listBox.innerHTML = slice.map(r => renderCardHtml(r, false)).join("");
         one("#found").textContent = `显示 ${total.toLocaleString()} / ${idxList.length.toLocaleString()} 项（第 ${curPage} / ${totalPages} 页）`;
         one("#empty").hidden = total !== 0;
@@ -730,7 +1162,7 @@
       }
 
       function applyFilter(page = 1) {
-        const q = normalized(fieldVal("q"));
+        const q = publicCode(normalized(fieldVal("q")));
         const sec = fieldVal("sector");
         const rel = fieldVal("related");
         const cat = fieldVal("category");
@@ -747,7 +1179,9 @@
           if (pri && row.pr !== pri) return false;
           if (tier && row.t !== tier) return false;
           if (cov) {
-            if (cov === "verified") {
+            if (cov === "history") {
+              if (!row.hs) return false;
+            } else if (cov === "verified") {
               if (!verifiedSet.has(row.st)) return false;
             } else if (row.st !== cov) {
               return false;
@@ -796,7 +1230,7 @@
       }
       function locateHash(hash, scroll = true) {
         let id;
-        try { id = decodeURIComponent(hash.slice(1)); } catch { return; }
+        try { id = publicCode(decodeURIComponent(hash.slice(1))); } catch { return; }
         const row = rows.get(id);
         if (!row) return;
         clearPin();
@@ -855,6 +1289,7 @@
         bar.addEventListener("change", e => turnPage(Number(e.target.value)));
       }
       function clearPin() {
+        disposePanels(pinnedBox);
         pinnedBox.hidden = true;
         pinnedBox.replaceChildren();
       }

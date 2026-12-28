@@ -35,24 +35,24 @@
       "bytes": 638639
     },
     "assets/figures/2026-11-property-investment/fig_03_1_investment.svg": {
-      "sha256": "7f2b0c9a010731db0bccfbffc6748a045ec33875575e8fa7ce8357c631258177",
-      "bytes": 229139
+      "sha256": "13b1e025c87a560816b72da143df06245a07301fc1afd65b7c8dd7f65a213f4c",
+      "bytes": 229143
     },
     "assets/figures/2026-11-property-investment/fig_03_2_property_chain.png": {
       "sha256": "938de025f75ff1a0736b640ccfd16be4bc17c57ac6a840156210f69985249a3a",
       "bytes": 520599
     },
     "assets/figures/2026-11-property-investment/fig_03_2_property_chain.svg": {
-      "sha256": "c8d714ef0be6af7b32b9d6dec88e8576cca6229a0e6fa7808c33814d24478406",
-      "bytes": 150025
+      "sha256": "dc1a8d6cf7cb3b4d969dc338deaffff473612b179d2f767ebda76d81840c2620",
+      "bytes": 150029
     },
     "assets/figures/2026-11-property-investment/fig_03_3_home_price_breadth.png": {
       "sha256": "870599ba6dc21288060733cedc9155723c1e39b8be1feaf87e2ec9b831cf2c5f",
       "bytes": 607716
     },
     "assets/figures/2026-11-property-investment/fig_03_3_home_price_breadth.svg": {
-      "sha256": "b6f5e8d478cd7f9222eab8a66dbbdef2ac9dfd7c7fdecd6a81d0798b0e60ed85",
-      "bytes": 227001
+      "sha256": "efd59dcb9101542d345e6dc98112f6dc6c034ed3e0bacf31f7dfda1c163e3f16",
+      "bytes": 227009
     }
   }
 }

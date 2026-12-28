@@ -12,7 +12,7 @@
   "source_sha256": [
     "099ea5c486acdc03d261b82c844c5afa8c354f3abc0e799b04ee14e0af501844",
     "24d8408d5f43fc032df92c0d31dd2600fcc183c751e4dfd3952c08992952d5c8",
-    "7e35de00f77370abfb17b0d3e2a2b215dbd78587b1357686d35a45bbf24fff47",
+    "7c9dc8757ef07c4edb6773b84bef82e92875345156a253dfe2358a5d396c94d6",
     "b7ec08c8bb4b525e227fabbdbdd717fd12335dffe1ec3fb88c02f529ae3d776a",
     "eab9987dc6ff5bad04c6480f36c7379178f80be06a7f36a57522ccd6d12d68c4",
     "ebe7545c6b058a36be74365b708596f59baf30ee910079899679ea25d6ed2ff1"
@@ -35,16 +35,16 @@
       "bytes": 447985
     },
     "assets/figures/2026-11-trade-fx/fig_07_1_export_markets.svg": {
-      "sha256": "626f04635a2e2450b075d4266c59fe751824fdda6e1c594f0488f035cddcdcfb",
-      "bytes": 309271
+      "sha256": "519e2d421a27e977fbd9b37f4fe330acddd775f278a424bbaeafaf23d998baef",
+      "bytes": 309273
     },
     "assets/figures/2026-11-trade-fx/fig_07_2_trade_fx.png": {
       "sha256": "b7ec08c8bb4b525e227fabbdbdd717fd12335dffe1ec3fb88c02f529ae3d776a",
       "bytes": 743351
     },
     "assets/figures/2026-11-trade-fx/fig_07_2_trade_fx.svg": {
-      "sha256": "7e35de00f77370abfb17b0d3e2a2b215dbd78587b1357686d35a45bbf24fff47",
-      "bytes": 188962
+      "sha256": "8bf6c27346122be065768cfc96b4294a20a1ce9cc318696413b0c122be136e79",
+      "bytes": 188964
     }
   }
 }

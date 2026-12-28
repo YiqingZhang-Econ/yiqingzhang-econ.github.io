@@ -19,7 +19,7 @@
     "c863931ccf93025240982663403d3177add98e396451d4d2162240d1e5526aed",
     "ce082cec3701c919d5566e11e3820b646667d2a239cf35f4ae1d492e8448ef95",
     "d505619584db6f2bf3d616592bcf866f97e6be22343e6e189ce78d77b658bfc8",
-    "550d819326ab275ad0e2096c5465eb46f9e939a306ca0c3f26e4c26e0ca2cfcb"
+    "e347d5ea9c8ebb7b8e3a819630244d5c5c446d18773c0445c15e2df044018380"
   ],
   "files": {
     "assets/downloads/2026-12-macro-asset-allocation/2026-12-macro-asset-allocation-accounting-bundle.xlsx": {
@@ -51,8 +51,8 @@
       "bytes": 489600
     },
     "assets/figures/2026-12-macro-asset-allocation/fig_10_2_gold_vs_us_real_rate.svg": {
-      "sha256": "550d819326ab275ad0e2096c5465eb46f9e939a306ca0c3f26e4c26e0ca2cfcb",
-      "bytes": 194826
+      "sha256": "e46f75f5c0f939196eaf9cc1486b636d8c0b1c4aa8e6d58bb2bf481bf5a17a85",
+      "bytes": 194828
     },
     "assets/figures/2026-12-macro-asset-allocation/fig_10_3_csi300_erp_and_dividend_spread.png": {
       "sha256": "c164cfbc0ba0bf165b3a47fd0f4a2fe6d31c4dd85bb97b03f4207524dfb2a568",

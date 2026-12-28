@@ -15,7 +15,7 @@
     "843403a8cc26161c950868a2f721d588e2f52f350ce75c11ec0c163d03dc7ac3",
     "a16bb2982b4517aca5d5462bdff4d7d46338a44af7ce2fc0794b96aea331af99",
     "af0348cb1f9b832d3103de7bc8c2ddcb9d65c7981aa64577128c478d2104885a",
-    "c31add561d097d79b78dfdd906f1d55f5136f0a1b705f80b3215462dcd030afd",
+    "e51401096580396ce81d93594519313a3134ed8e8d9128d246a7de512dcecc14",
     "ebfb79ccb6aff0d9a2f8c582a9cb5f7f56df776e5af935b7f300c1bc81d3ba90"
   ],
   "files": {
@@ -40,24 +40,24 @@
       "bytes": 536930
     },
     "assets/figures/2026-12-overseas-macro/fig_08_1_us_cpi.svg": {
-      "sha256": "d36f4bb0975a66a1679ab00de2415926ac47a12d34bc328a8de243a937c77e4c",
-      "bytes": 312144
+      "sha256": "207b00135bac0e63ac513eb4b674dae7c0d309ea5b334f023675092ea570d8c8",
+      "bytes": 312148
     },
     "assets/figures/2026-12-overseas-macro/fig_08_2_us_jobs.png": {
       "sha256": "cf0737887186de5c1be0753f61f805469109c2f1fee2b23c4af60d787bfaed3d",
       "bytes": 774842
     },
     "assets/figures/2026-12-overseas-macro/fig_08_2_us_jobs.svg": {
-      "sha256": "b18d930ceaf43181b30557ee69fe18346ccb8da9ee0140bad6094891f6a807c5",
-      "bytes": 272929
+      "sha256": "fd79d5e309cbdf8ceaf3aa7bc8bc258eae7472fc2ecf6a415ff3320ceb8f2577",
+      "bytes": 272933
     },
     "assets/figures/2026-12-overseas-macro/fig_08_3_ust_curve.png": {
       "sha256": "0cd352ea1e524a2f1c84e66302066995fff8869775a68629d33ee9ae9e31b0b8",
       "bytes": 512641
     },
     "assets/figures/2026-12-overseas-macro/fig_08_3_ust_curve.svg": {
-      "sha256": "c31add561d097d79b78dfdd906f1d55f5136f0a1b705f80b3215462dcd030afd",
-      "bytes": 283897
+      "sha256": "2b445538e6118ef50049b2c18ff5b478d708cc5aebc68c954aea6700dd715a65",
+      "bytes": 283901
     }
   }
 }

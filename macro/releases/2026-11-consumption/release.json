@@ -30,16 +30,16 @@
       "bytes": 599492
     },
     "assets/figures/2026-11-consumption/fig_02_1_retail.svg": {
-      "sha256": "705194ca36ff4385f78f5a83261a2e932653ae8a66b39411f0a8e9940432b832",
-      "bytes": 265342
+      "sha256": "261e85ccb8f7e6b50c6fad9c17e9ec65cf6f5e742a673faefabf78a4b13eeedf",
+      "bytes": 265346
     },
     "assets/figures/2026-11-consumption/fig_02_2_household_apc.png": {
       "sha256": "1f02fe226ca335c239decd9547f558ed7ec501afd89c93d23bd853856f28281c",
       "bytes": 635118
     },
     "assets/figures/2026-11-consumption/fig_02_2_household_apc.svg": {
-      "sha256": "17f441a44fc8e8ce08b688fc6825623d372d1d5c86a3f36842551536254a1c2f",
-      "bytes": 152692
+      "sha256": "0df455f617969040784f1f03cccc14a0ba0f1b199e81775d98c7c8be11d80c2f",
+      "bytes": 152694
     }
   }
 }

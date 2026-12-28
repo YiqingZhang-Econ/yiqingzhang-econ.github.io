@@ -36,7 +36,7 @@ L 64 113.64
 z
 " style="fill: #ffffff"/>
    </g>
-   <g id="series-zero-0">
+   <g id="baseline-zero-0">
     <path d="M 64 233.823836 
 L 800 233.823836 
 " clip-path="url(#p4cdfbe2f42)" style="fill: none; stroke: #a6a8aa; stroke-width: 0.9; stroke-linecap: square"/>
@@ -2212,7 +2212,7 @@ L 64 375.57
 z
 " style="fill: #ffffff"/>
    </g>
-   <g id="series-zero-1">
+   <g id="baseline-zero-1">
     <path d="M 64 475.983878 
 L 800 475.983878 
 " clip-path="url(#p9f1c398bfd)" style="fill: none; stroke: #a6a8aa; stroke-width: 0.9; stroke-linecap: square"/>

@@ -30,16 +30,16 @@
       "bytes": 743449
     },
     "assets/figures/2026-11-fiscal-debt/fig_05_1_two_budgets.svg": {
-      "sha256": "f7bae316d8d2856ba074264aad3ac17b03f5379550ccdfccb977a17e438f5a60",
-      "bytes": 208378
+      "sha256": "609364bb63a71739e3ba2dd8e07f5c2f79fcb6210fb060c3eb84ffe3fa6d5113",
+      "bytes": 208382
     },
     "assets/figures/2026-11-fiscal-debt/fig_05_2_tax_progress.png": {
       "sha256": "4f9bb84b8689829dc96b95888800280b60c1386735b587a21438a9dea17462f3",
       "bytes": 566515
     },
     "assets/figures/2026-11-fiscal-debt/fig_05_2_tax_progress.svg": {
-      "sha256": "757c3e2f04d12542966971231bca011ee0ba88cc7b612ab1c272c36ac30bfb37",
-      "bytes": 314728
+      "sha256": "918da2714810c84fe06c9b08c1b9db05316146066e666a7fae55261f124cfc91",
+      "bytes": 314732
     }
   }
 }

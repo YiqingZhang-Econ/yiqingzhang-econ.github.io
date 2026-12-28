@@ -10,12 +10,12 @@
   "genre": "数据点评",
   "as_of": "2026-12-27",
   "source_sha256": [
-    "fc3e86087201e7ebca37a0c9f7c2db47ef40967f8cefe79d825f2fe4ce1de4d7",
+    "15c0b27f705bf8e7ce14220e1a4d09d62ff446b734ce012674a1e9602d075465",
     "198b2f8ade507254286357831c9a88f49427a8a6f90154a99697307601fec12d",
     "51a5ae3b5196a2f018b5436bfd1b4fc7d2817f96831f79acaf8df2dbeb611fb0",
     "60e1e9a2ecbabb7719d783bb75175dc261e0caf9b437b19c533baae2b2af9abf",
     "75e9b06df33d8e1c834122e7010d8cf8b3c1e5a6f0d899e433c9c8bc9f029b95",
-    "dffb539f73524b98deef025ab2926346bd95abb50376d365fad808076edd1ccf",
+    "a50f6d53f3bd656c9c6fe77a6d77612a891fcc433b65778d508c027d26bac57f",
     "c213947ba9f85d6e066d170bc1dc6614c932a1cbd9f0be95bdc9d1a84b7c5538"
   ],
   "files": {
@@ -36,16 +36,16 @@
       "bytes": 349388
     },
     "assets/figures/2026-11-industrial-profits/fig_01_1_pmi_pulls_spreads.svg": {
-      "sha256": "fc3e86087201e7ebca37a0c9f7c2db47ef40967f8cefe79d825f2fe4ce1de4d7",
-      "bytes": 150821
+      "sha256": "f88c288a027ce126f4babfd7ecfbc06c83271347f6dd69d5a11bc85c19fe4818",
+      "bytes": 150825
     },
     "assets/figures/2026-11-industrial-profits/fig_01_2_production_profit_inventory.png": {
       "sha256": "198b2f8ade507254286357831c9a88f49427a8a6f90154a99697307601fec12d",
       "bytes": 353745
     },
     "assets/figures/2026-11-industrial-profits/fig_01_2_production_profit_inventory.svg": {
-      "sha256": "dffb539f73524b98deef025ab2926346bd95abb50376d365fad808076edd1ccf",
-      "bytes": 155754
+      "sha256": "bf449c4ab359e5c63769ac477ba2d970b001bed59e8fa27b3db71c8047db7e86",
+      "bytes": 155758
     }
   }
 }
